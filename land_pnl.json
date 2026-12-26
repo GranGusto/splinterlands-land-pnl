@@ -1,8 +1,8 @@
 {
   "player": "punger",
   "period_start": "2026-12-01T00:00:00Z",
-  "period_end": "2026-12-26T17:20:45.333872Z",
-  "generated_at": "2026-12-26T17:20:45Z",
+  "period_end": "2026-12-26T23:20:45.677767Z",
+  "generated_at": "2026-12-26T23:20:46Z",
   "sources": [
     "Hive custom_json sm_land_operation (Punger operations)",
     "Hive custom_json sm_place_work_order / sm_claim_work_orders / sm_set_building_props / sm_speed_up_work_order",
@@ -15,17 +15,17 @@
     "harvest_income_dec": 42343.07,
     "harvest_food_dec": -11752.6,
     "work_order_inputs_dec": -42644.13,
-    "work_order_outputs_dec": 40188.74,
+    "work_order_outputs_dec": 40267.33,
     "active_wip_cost_dec": 5229.24,
-    "ready_unclaimed_outputs_dec": 3919.47,
-    "operating_result_dec": 28135.08,
+    "ready_unclaimed_outputs_dec": 0,
+    "operating_result_dec": 28213.67,
     "swap_result_dec": -1039.23,
     "transfer_result_dec": -155.46,
-    "lp_fee_income_dec": 1046.81,
-    "total_net_dec": 27987.2,
-    "taxes_memo_dec": 9178.95,
+    "lp_fee_income_dec": 1109.87,
+    "total_net_dec": 28128.85,
+    "taxes_memo_dec": 9187.68,
     "harvest_tax_dec": 4713.53,
-    "work_order_tax_dec": 4465.42,
+    "work_order_tax_dec": 4474.15,
     "dec_spent_on_buys_dec": 30033.51,
     "dec_received_from_sells_dec": 3968.43,
     "resource_resource_swap_dec": 15035.79,
@@ -34,17 +34,17 @@
     "bib_used": 5,
     "time_crystals_speedup": 11,
     "dec_staked_total": 818334,
-    "lp_position_value_dec": 200541.85,
-    "inventory_value_dec": 725573.16
+    "lp_position_value_dec": 201528.43,
+    "inventory_value_dec": 697050.19
   },
   "by_category": {
     "harvest_food": -11752.6,
     "harvest_income": 42343.07,
-    "lp_fee": 1046.81,
+    "lp_fee": 1109.87,
     "swap": -1039.23,
     "transfer": -155.46,
     "work_order_input": -42644.13,
-    "work_order_output": 40188.74
+    "work_order_output": 40267.33
   },
   "by_resource": [
     {
@@ -132,10 +132,10 @@
       "resource": "RESEARCH",
       "qty_in": 2794.843974,
       "qty_out": 1120.0,
-      "value_in_dec": 16354.33,
+      "value_in_dec": 16432.92,
       "value_out_dec": 7529.78,
       "qty_net": 1674.843974,
-      "value_net_dec": 8824.545317
+      "value_net_dec": 8903.132985
     },
     {
       "resource": "RHODIUM",
@@ -263,7 +263,7 @@
       "swap_transfer_dec": -96.12,
       "lp_fee_dec": 25.52,
       "net_dec": 4193.77,
-      "cumulative_net_dec": 4422.62
+      "cumulative_net_dec": 4422.61
     },
     {
       "date": "2026-12-04",
@@ -272,7 +272,7 @@
       "swap_transfer_dec": 0.0,
       "lp_fee_dec": 14.63,
       "net_dec": 14.63,
-      "cumulative_net_dec": 4437.25
+      "cumulative_net_dec": 4437.24
     },
     {
       "date": "2026-12-05",
@@ -281,16 +281,16 @@
       "swap_transfer_dec": 0.0,
       "lp_fee_dec": 42.44,
       "net_dec": 1261.19,
-      "cumulative_net_dec": 5698.44
+      "cumulative_net_dec": 5698.42
     },
     {
       "date": "2026-12-06",
       "harvest_dec": 0.0,
       "work_order_dec": 0.0,
       "swap_transfer_dec": 0.0,
-      "lp_fee_dec": 6.89,
-      "net_dec": 6.89,
-      "cumulative_net_dec": 5705.32
+      "lp_fee_dec": 6.88,
+      "net_dec": 6.88,
+      "cumulative_net_dec": 5705.31
     },
     {
       "date": "2026-12-07",
@@ -299,7 +299,7 @@
       "swap_transfer_dec": 0.0,
       "lp_fee_dec": 6.92,
       "net_dec": 6.92,
-      "cumulative_net_dec": 5712.25
+      "cumulative_net_dec": 5712.23
     },
     {
       "date": "2026-12-08",
@@ -308,7 +308,7 @@
       "swap_transfer_dec": 0.0,
       "lp_fee_dec": 48.18,
       "net_dec": 48.18,
-      "cumulative_net_dec": 5760.43
+      "cumulative_net_dec": 5760.41
     },
     {
       "date": "2026-12-09",
@@ -317,7 +317,7 @@
       "swap_transfer_dec": 0.0,
       "lp_fee_dec": 11.22,
       "net_dec": 11.22,
-      "cumulative_net_dec": 5771.65
+      "cumulative_net_dec": 5771.63
     },
     {
       "date": "2026-12-10",
@@ -325,8 +325,8 @@
       "work_order_dec": 0.0,
       "swap_transfer_dec": -39.86,
       "lp_fee_dec": 4.28,
-      "net_dec": 10603.31,
-      "cumulative_net_dec": 16374.96
+      "net_dec": 10603.3,
+      "cumulative_net_dec": 16374.93
     },
     {
       "date": "2026-12-11",
@@ -335,7 +335,7 @@
       "swap_transfer_dec": 0.0,
       "lp_fee_dec": 46.21,
       "net_dec": 46.21,
-      "cumulative_net_dec": 16421.17
+      "cumulative_net_dec": 16421.14
     },
     {
       "date": "2026-12-12",
@@ -344,7 +344,7 @@
       "swap_transfer_dec": 0.0,
       "lp_fee_dec": 5.5,
       "net_dec": 5.5,
-      "cumulative_net_dec": 16426.67
+      "cumulative_net_dec": 16426.64
     },
     {
       "date": "2026-12-13",
@@ -353,16 +353,16 @@
       "swap_transfer_dec": 0.0,
       "lp_fee_dec": 42.27,
       "net_dec": 42.27,
-      "cumulative_net_dec": 16468.95
+      "cumulative_net_dec": 16468.91
     },
     {
       "date": "2026-12-14",
       "harvest_dec": 0.0,
       "work_order_dec": 0.0,
       "swap_transfer_dec": 0.0,
-      "lp_fee_dec": 33.36,
-      "net_dec": 33.36,
-      "cumulative_net_dec": 16502.31
+      "lp_fee_dec": 33.35,
+      "net_dec": 33.35,
+      "cumulative_net_dec": 16502.26
     },
     {
       "date": "2026-12-15",
@@ -371,7 +371,7 @@
       "swap_transfer_dec": 0.0,
       "lp_fee_dec": 21.9,
       "net_dec": 3218.74,
-      "cumulative_net_dec": 19721.05
+      "cumulative_net_dec": 19721.0
     },
     {
       "date": "2026-12-16",
@@ -380,25 +380,25 @@
       "swap_transfer_dec": -39.56,
       "lp_fee_dec": 41.16,
       "net_dec": 2955.09,
-      "cumulative_net_dec": 22676.14
+      "cumulative_net_dec": 22676.09
     },
     {
       "date": "2026-12-17",
       "harvest_dec": 0.0,
       "work_order_dec": 0.0,
       "swap_transfer_dec": 0.0,
-      "lp_fee_dec": 58.62,
-      "net_dec": 58.62,
-      "cumulative_net_dec": 22734.76
+      "lp_fee_dec": 58.61,
+      "net_dec": 58.61,
+      "cumulative_net_dec": 22734.7
     },
     {
       "date": "2026-12-18",
       "harvest_dec": 0.0,
       "work_order_dec": 0.0,
       "swap_transfer_dec": 0.0,
-      "lp_fee_dec": 22.99,
-      "net_dec": 22.99,
-      "cumulative_net_dec": 22757.75
+      "lp_fee_dec": 22.98,
+      "net_dec": 22.98,
+      "cumulative_net_dec": 22757.69
     },
     {
       "date": "2026-12-19",
@@ -407,7 +407,7 @@
       "swap_transfer_dec": 0.0,
       "lp_fee_dec": 8.91,
       "net_dec": 8.91,
-      "cumulative_net_dec": 22766.66
+      "cumulative_net_dec": 22766.59
     },
     {
       "date": "2026-12-20",
@@ -416,25 +416,25 @@
       "swap_transfer_dec": 0.0,
       "lp_fee_dec": 55.12,
       "net_dec": 1221.95,
-      "cumulative_net_dec": 23988.61
+      "cumulative_net_dec": 23988.54
     },
     {
       "date": "2026-12-21",
       "harvest_dec": 6.77,
       "work_order_dec": -1869.28,
       "swap_transfer_dec": -17.53,
-      "lp_fee_dec": 35.83,
-      "net_dec": -1844.2,
-      "cumulative_net_dec": 22144.41
+      "lp_fee_dec": 35.82,
+      "net_dec": -1844.21,
+      "cumulative_net_dec": 22144.33
     },
     {
       "date": "2026-12-22",
       "harvest_dec": 4087.87,
       "work_order_dec": -4616.1,
       "swap_transfer_dec": -231.93,
-      "lp_fee_dec": 27.3,
-      "net_dec": -732.86,
-      "cumulative_net_dec": 21411.54
+      "lp_fee_dec": 27.29,
+      "net_dec": -732.87,
+      "cumulative_net_dec": 21411.46
     },
     {
       "date": "2026-12-23",
@@ -442,17 +442,17 @@
       "work_order_dec": -2733.18,
       "swap_transfer_dec": 105.49,
       "lp_fee_dec": 47.72,
-      "net_dec": -2579.96,
-      "cumulative_net_dec": 18831.58
+      "net_dec": -2579.97,
+      "cumulative_net_dec": 18831.49
     },
     {
       "date": "2026-12-24",
       "harvest_dec": 110.3,
       "work_order_dec": -875.75,
       "swap_transfer_dec": -858.04,
-      "lp_fee_dec": 21.44,
-      "net_dec": -1602.05,
-      "cumulative_net_dec": 17229.53
+      "lp_fee_dec": 21.43,
+      "net_dec": -1602.06,
+      "cumulative_net_dec": 17229.44
     },
     {
       "date": "2026-12-25",
@@ -461,16 +461,16 @@
       "swap_transfer_dec": -3.99,
       "lp_fee_dec": 22.81,
       "net_dec": 2648.32,
-      "cumulative_net_dec": 19877.85
+      "cumulative_net_dec": 19877.76
     },
     {
       "date": "2026-12-26",
       "harvest_dec": 2889.47,
-      "work_order_dec": 5066.31,
+      "work_order_dec": 5144.9,
       "swap_transfer_dec": -13.17,
-      "lp_fee_dec": 166.72,
-      "net_dec": 8109.34,
-      "cumulative_net_dec": 27987.2
+      "lp_fee_dec": 229.88,
+      "net_dec": 8251.09,
+      "cumulative_net_dec": 28128.85
     }
   ],
   "work_orders": [
@@ -921,14 +921,14 @@
     {
       "work_order_id": 8563,
       "item_symbol": "RESEARCH",
-      "building_type": null,
-      "building_level": null,
+      "building_type": "tower",
+      "building_level": 1,
       "plot_id": 75738,
       "total_quantity": 1000.0,
       "player_quantity": 900.0,
-      "state": "ready_unclaimed",
+      "state": "claimed",
       "created": "2026-12-23T19:59:00Z",
-      "output_timestamp": "2026-12-26T17:17:00Z",
+      "output_timestamp": "2026-12-26T18:51:51Z",
       "inputs": [
         {
           "resource": "PIE",
@@ -956,8 +956,8 @@
         }
       ],
       "input_value_dec": 6064.879506,
-      "output_value_dec": 3919.472422,
-      "tax_value_dec": 435.496936,
+      "output_value_dec": 3998.06009,
+      "tax_value_dec": 444.228899,
       "time_crystals_used": 0
     },
     {
@@ -2080,14 +2080,14 @@
       "token": "DEC-GRAIN",
       "pool_symbol": "GRAIN",
       "shares": 102325.81,
-      "total_shares": 342258182.883,
-      "share_pct": 0.029897,
-      "resource_share": 1743441.456916,
-      "dec_share": 13186.299437,
-      "reserve_value_dec": 88191088.82,
-      "position_value_dec": 26366.72,
-      "estimated_fee_income_dec": 60.12,
-      "pool_lp_fee_volume_dec": 201080.21,
+      "total_shares": 342784786.61,
+      "share_pct": 0.029851,
+      "resource_share": 1747633.265535,
+      "dec_share": 13155.753697,
+      "reserve_value_dec": 88096436.13,
+      "position_value_dec": 26297.96,
+      "estimated_fee_income_dec": 60.95,
+      "pool_lp_fee_volume_dec": 204162.78,
       "deposits_in_period": 0,
       "withdrawals_in_period": 0,
       "note": "Ingen add/remove liquidity-ops fundet for punger i perioden; share antages uændret."
@@ -2096,14 +2096,14 @@
       "token": "DEC-VOUCHER",
       "pool_symbol": "VOUCHER",
       "shares": 7847.764,
-      "total_shares": 3744864.627,
-      "share_pct": 0.209561,
-      "resource_share": 3858.906166,
-      "dec_share": 87087.570427,
-      "reserve_value_dec": 83114412.64,
-      "position_value_dec": 174175.13,
-      "estimated_fee_income_dec": 986.69,
-      "pool_lp_fee_volume_dec": 470837.67,
+      "total_shares": 3744881.784,
+      "share_pct": 0.20956,
+      "resource_share": 3837.11705,
+      "dec_share": 87615.239915,
+      "reserve_value_dec": 83618392.54,
+      "position_value_dec": 175230.47,
+      "estimated_fee_income_dec": 1048.93,
+      "pool_lp_fee_volume_dec": 500537.63,
       "deposits_in_period": 0,
       "withdrawals_in_period": 0,
       "note": "Ingen add/remove liquidity-ops fundet for punger i perioden; share antages uændret."
@@ -2113,442 +2113,442 @@
     {
       "date": "2026-12-01",
       "pool_symbol": "GRAIN",
-      "fee_dec": 1.072928,
+      "fee_dec": 1.071279,
       "pool_fee_volume_dec": 143548.652053
     },
     {
       "date": "2026-12-02",
       "pool_symbol": "GRAIN",
-      "fee_dec": 1.878062,
+      "fee_dec": 1.875177,
       "pool_fee_volume_dec": 251268.850579
     },
     {
       "date": "2026-12-03",
       "pool_symbol": "GRAIN",
-      "fee_dec": 1.174487,
+      "fee_dec": 1.172683,
       "pool_fee_volume_dec": 157136.445737
     },
     {
       "date": "2026-12-04",
       "pool_symbol": "GRAIN",
-      "fee_dec": 2.809943,
+      "fee_dec": 2.805627,
       "pool_fee_volume_dec": 375946.645263
     },
     {
       "date": "2026-12-05",
       "pool_symbol": "GRAIN",
-      "fee_dec": 1.244223,
+      "fee_dec": 1.242312,
       "pool_fee_volume_dec": 166466.520947
     },
     {
       "date": "2026-12-06",
       "pool_symbol": "GRAIN",
-      "fee_dec": 2.677159,
+      "fee_dec": 2.673046,
       "pool_fee_volume_dec": 358181.233579
     },
     {
       "date": "2026-12-07",
       "pool_symbol": "GRAIN",
-      "fee_dec": 1.328068,
+      "fee_dec": 1.326028,
       "pool_fee_volume_dec": 177684.255
     },
     {
       "date": "2026-12-08",
       "pool_symbol": "GRAIN",
-      "fee_dec": 0.935014,
+      "fee_dec": 0.933578,
       "pool_fee_volume_dec": 125096.964263
     },
     {
       "date": "2026-12-09",
       "pool_symbol": "GRAIN",
-      "fee_dec": 2.08296,
+      "fee_dec": 2.079761,
       "pool_fee_volume_dec": 278682.482789
     },
     {
       "date": "2026-12-10",
       "pool_symbol": "GRAIN",
-      "fee_dec": 1.571734,
+      "fee_dec": 1.569319,
       "pool_fee_volume_dec": 210284.696053
     },
     {
       "date": "2026-12-11",
       "pool_symbol": "GRAIN",
-      "fee_dec": 1.483922,
+      "fee_dec": 1.481643,
       "pool_fee_volume_dec": 198536.265158
     },
     {
       "date": "2026-12-12",
       "pool_symbol": "GRAIN",
-      "fee_dec": 0.903578,
+      "fee_dec": 0.90219,
       "pool_fee_volume_dec": 120891.154105
     },
     {
       "date": "2026-12-13",
       "pool_symbol": "GRAIN",
-      "fee_dec": 4.654908,
+      "fee_dec": 4.647757,
       "pool_fee_volume_dec": 622787.326421
     },
     {
       "date": "2026-12-14",
       "pool_symbol": "GRAIN",
-      "fee_dec": 5.486977,
+      "fee_dec": 5.478548,
       "pool_fee_volume_dec": 734111.117895
     },
     {
       "date": "2026-12-15",
       "pool_symbol": "GRAIN",
-      "fee_dec": 1.776407,
+      "fee_dec": 1.773678,
       "pool_fee_volume_dec": 237668.244368
     },
     {
       "date": "2026-12-16",
       "pool_symbol": "GRAIN",
-      "fee_dec": 2.419631,
+      "fee_dec": 2.415914,
       "pool_fee_volume_dec": 323726.140211
     },
     {
       "date": "2026-12-17",
       "pool_symbol": "GRAIN",
-      "fee_dec": 3.716785,
+      "fee_dec": 3.711075,
       "pool_fee_volume_dec": 497274.321316
     },
     {
       "date": "2026-12-18",
       "pool_symbol": "GRAIN",
-      "fee_dec": 2.236742,
+      "fee_dec": 2.233306,
       "pool_fee_volume_dec": 299257.193526
     },
     {
       "date": "2026-12-19",
       "pool_symbol": "GRAIN",
-      "fee_dec": 1.848057,
+      "fee_dec": 1.845218,
       "pool_fee_volume_dec": 247254.424053
     },
     {
       "date": "2026-12-20",
       "pool_symbol": "GRAIN",
-      "fee_dec": 1.633414,
+      "fee_dec": 1.630905,
       "pool_fee_volume_dec": 218537.004211
     },
     {
       "date": "2026-12-21",
       "pool_symbol": "GRAIN",
-      "fee_dec": 4.627141,
+      "fee_dec": 4.620033,
       "pool_fee_volume_dec": 619072.313737
     },
     {
       "date": "2026-12-22",
       "pool_symbol": "GRAIN",
-      "fee_dec": 4.673249,
+      "fee_dec": 4.66607,
       "pool_fee_volume_dec": 625241.136
     },
     {
       "date": "2026-12-23",
       "pool_symbol": "GRAIN",
-      "fee_dec": 2.631698,
+      "fee_dec": 2.627655,
       "pool_fee_volume_dec": 352098.904211
     },
     {
       "date": "2026-12-24",
       "pool_symbol": "GRAIN",
-      "fee_dec": 3.458639,
+      "fee_dec": 3.453326,
       "pool_fee_volume_dec": 462736.631895
     },
     {
       "date": "2026-12-25",
       "pool_symbol": "GRAIN",
-      "fee_dec": 1.118627,
+      "fee_dec": 1.116908,
       "pool_fee_volume_dec": 149662.769789
     },
     {
       "date": "2026-12-26",
       "pool_symbol": "GRAIN",
-      "fee_dec": 0.673111,
-      "pool_fee_volume_dec": 90056.618053
+      "fee_dec": 1.592265,
+      "pool_fee_volume_dec": 213359.342158
     },
     {
       "date": "2026-12-01",
       "pool_symbol": "VOUCHER",
-      "fee_dec": 198.531305,
+      "fee_dec": 198.530396,
       "pool_fee_volume_dec": 3789476.146842
     },
     {
       "date": "2026-12-02",
       "pool_symbol": "VOUCHER",
-      "fee_dec": 27.360099,
+      "fee_dec": 27.359974,
       "pool_fee_volume_dec": 522237.251263
     },
     {
       "date": "2026-12-03",
       "pool_symbol": "VOUCHER",
-      "fee_dec": 24.343762,
+      "fee_dec": 24.34365,
       "pool_fee_volume_dec": 464662.764211
     },
     {
       "date": "2026-12-04",
       "pool_symbol": "VOUCHER",
-      "fee_dec": 11.821619,
+      "fee_dec": 11.821565,
       "pool_fee_volume_dec": 225645.747895
     },
     {
       "date": "2026-12-05",
       "pool_symbol": "VOUCHER",
-      "fee_dec": 41.195622,
+      "fee_dec": 41.195433,
       "pool_fee_volume_dec": 786323.482053
     },
     {
       "date": "2026-12-06",
       "pool_symbol": "VOUCHER",
-      "fee_dec": 4.211922,
+      "fee_dec": 4.211903,
       "pool_fee_volume_dec": 80395.276
     },
     {
       "date": "2026-12-07",
       "pool_symbol": "VOUCHER",
-      "fee_dec": 5.596276,
+      "fee_dec": 5.59625,
       "pool_fee_volume_dec": 106819.193316
     },
     {
       "date": "2026-12-08",
       "pool_symbol": "VOUCHER",
-      "fee_dec": 47.247147,
+      "fee_dec": 47.24693,
       "pool_fee_volume_dec": 901832.256316
     },
     {
       "date": "2026-12-09",
       "pool_symbol": "VOUCHER",
-      "fee_dec": 9.140448,
+      "fee_dec": 9.140406,
       "pool_fee_volume_dec": 174468.759632
     },
     {
       "date": "2026-12-10",
       "pool_symbol": "VOUCHER",
-      "fee_dec": 2.710918,
+      "fee_dec": 2.710906,
       "pool_fee_volume_dec": 51744.784158
     },
     {
       "date": "2026-12-11",
       "pool_symbol": "VOUCHER",
-      "fee_dec": 44.726365,
+      "fee_dec": 44.72616,
       "pool_fee_volume_dec": 853716.707421
     },
     {
       "date": "2026-12-12",
       "pool_symbol": "VOUCHER",
-      "fee_dec": 4.598931,
+      "fee_dec": 4.59891,
       "pool_fee_volume_dec": 87782.330789
     },
     {
       "date": "2026-12-13",
       "pool_symbol": "VOUCHER",
-      "fee_dec": 37.619571,
+      "fee_dec": 37.619399,
       "pool_fee_volume_dec": 718065.433158
     },
     {
       "date": "2026-12-14",
       "pool_symbol": "VOUCHER",
-      "fee_dec": 27.872617,
+      "fee_dec": 27.872489,
       "pool_fee_volume_dec": 532019.959842
     },
     {
       "date": "2026-12-15",
       "pool_symbol": "VOUCHER",
-      "fee_dec": 20.125992,
+      "fee_dec": 20.1259,
       "pool_fee_volume_dec": 384155.879316
     },
     {
       "date": "2026-12-16",
       "pool_symbol": "VOUCHER",
-      "fee_dec": 38.745306,
+      "fee_dec": 38.745129,
       "pool_fee_volume_dec": 739552.953368
     },
     {
       "date": "2026-12-17",
       "pool_symbol": "VOUCHER",
-      "fee_dec": 54.903162,
+      "fee_dec": 54.90291,
       "pool_fee_volume_dec": 1047966.824
     },
     {
       "date": "2026-12-18",
       "pool_symbol": "VOUCHER",
-      "fee_dec": 20.749406,
+      "fee_dec": 20.749311,
       "pool_fee_volume_dec": 396055.309158
     },
     {
       "date": "2026-12-19",
       "pool_symbol": "VOUCHER",
-      "fee_dec": 7.060791,
+      "fee_dec": 7.060759,
       "pool_fee_volume_dec": 134773.205263
     },
     {
       "date": "2026-12-20",
       "pool_symbol": "VOUCHER",
-      "fee_dec": 53.48925,
+      "fee_dec": 53.489005,
       "pool_fee_volume_dec": 1020978.721526
     },
     {
       "date": "2026-12-21",
       "pool_symbol": "VOUCHER",
-      "fee_dec": 31.203815,
+      "fee_dec": 31.203672,
       "pool_fee_volume_dec": 595604.373684
     },
     {
       "date": "2026-12-22",
       "pool_symbol": "VOUCHER",
-      "fee_dec": 22.623002,
+      "fee_dec": 22.622898,
       "pool_fee_volume_dec": 431817.675789
     },
     {
       "date": "2026-12-23",
       "pool_symbol": "VOUCHER",
-      "fee_dec": 45.092273,
+      "fee_dec": 45.092067,
       "pool_fee_volume_dec": 860701.005474
     },
     {
       "date": "2026-12-24",
       "pool_symbol": "VOUCHER",
-      "fee_dec": 17.978247,
+      "fee_dec": 17.978164,
       "pool_fee_volume_dec": 343160.676526
     },
     {
       "date": "2026-12-25",
       "pool_symbol": "VOUCHER",
-      "fee_dec": 21.693047,
+      "fee_dec": 21.692948,
       "pool_fee_volume_dec": 414067.112789
     },
     {
       "date": "2026-12-26",
       "pool_symbol": "VOUCHER",
-      "fee_dec": 166.049757,
-      "pool_fee_volume_dec": 3169482.984
+      "fee_dec": 228.288154,
+      "pool_fee_volume_dec": 4357481.440158
     }
   ],
   "inventory": [
     {
       "resource": "AURA",
       "quantity": 106397.829,
-      "price_dec": 0.4,
-      "value_dec": 42559.13
+      "price_dec": 0.40166,
+      "value_dec": 42735.75
     },
     {
       "resource": "COPPER",
       "quantity": 39.679,
-      "price_dec": 0.555,
-      "value_dec": 22.02
+      "price_dec": 0.552,
+      "value_dec": 21.9
     },
     {
       "resource": "ESSENCE",
       "quantity": 1248.147,
-      "price_dec": 2.7901510817,
-      "value_dec": 3482.52
+      "price_dec": 2.764,
+      "value_dec": 3449.88
     },
     {
       "resource": "GRAIN",
       "quantity": 691913.654,
-      "price_dec": 0.0076586126,
-      "value_dec": 5299.1
+      "price_dec": 0.0077193816,
+      "value_dec": 5341.15
     },
     {
       "resource": "IBAR",
       "quantity": 30.931,
-      "price_dec": 5.973,
-      "value_dec": 184.75
+      "price_dec": 5.56146,
+      "value_dec": 172.02
     },
     {
       "resource": "IRON",
       "quantity": 4786.374,
-      "price_dec": 0.151,
-      "value_dec": 722.74
+      "price_dec": 0.15,
+      "value_dec": 717.96
     },
     {
       "resource": "KARNMIX",
       "quantity": 16.886,
-      "price_dec": 1.5337459566,
-      "value_dec": 25.9
+      "price_dec": 1.52639,
+      "value_dec": 25.77
     },
     {
       "resource": "PIE",
       "quantity": 1.522,
-      "price_dec": 1.572530625,
-      "value_dec": 2.39
+      "price_dec": 1.503,
+      "value_dec": 2.29
     },
     {
       "resource": "PLANK",
       "quantity": 319.581,
-      "price_dec": 10.0313333333,
-      "value_dec": 3205.82
+      "price_dec": 10.083,
+      "value_dec": 3222.34
     },
     {
       "resource": "RESEARCH",
-      "quantity": 150430.407,
-      "price_dec": 4.3549693582,
-      "value_dec": 655119.81
+      "quantity": 151330.407,
+      "price_dec": 4.139792,
+      "value_dec": 626476.41
     },
     {
       "resource": "RESEARCHP",
-      "quantity": 181550.407,
+      "quantity": 182450.407,
       "price_dec": 0.0,
       "value_dec": 0.0
     },
     {
       "resource": "RHODIUM",
       "quantity": 6.262,
-      "price_dec": 1.098,
-      "value_dec": 6.88
+      "price_dec": 1.15156,
+      "value_dec": 7.21
     },
     {
       "resource": "SEED",
       "quantity": 3633.764,
-      "price_dec": 0.39527,
-      "value_dec": 1436.32
+      "price_dec": 0.4009,
+      "value_dec": 1456.78
     },
     {
       "resource": "SOUL",
       "quantity": 9.968,
-      "price_dec": 0.30893,
-      "value_dec": 3.08
+      "price_dec": 0.25828,
+      "value_dec": 2.57
     },
     {
       "resource": "SPARKSTONE",
       "quantity": 2389.811,
-      "price_dec": 0.322163016,
-      "value_dec": 769.91
+      "price_dec": 0.29618,
+      "value_dec": 707.81
     },
     {
       "resource": "STONE",
       "quantity": 101765.019,
-      "price_dec": 0.05436,
-      "value_dec": 5531.95
+      "price_dec": 0.0538550505,
+      "value_dec": 5480.56
     },
     {
       "resource": "TIN",
       "quantity": 1340.785,
-      "price_dec": 0.281013162,
-      "value_dec": 376.78
+      "price_dec": 0.253,
+      "value_dec": 339.22
     },
     {
       "resource": "TRIFOIL",
       "quantity": 9.999,
-      "price_dec": 2.07321,
-      "value_dec": 20.73
+      "price_dec": 1.99704,
+      "value_dec": 19.97
     },
     {
       "resource": "VANADIUM",
       "quantity": 1.78,
-      "price_dec": 3.52997,
-      "value_dec": 6.28
+      "price_dec": 3.56451,
+      "value_dec": 6.34
     },
     {
       "resource": "VIRTULIUM",
       "quantity": 2007.462,
-      "price_dec": 0.28701,
-      "value_dec": 576.16
+      "price_dec": 0.2962,
+      "value_dec": 594.61
     },
     {
       "resource": "WOOD",
       "quantity": 348313.918,
-      "price_dec": 0.01786,
-      "value_dec": 6220.89
+      "price_dec": 0.018,
+      "value_dec": 6269.65
     }
   ],
   "taxes": [
@@ -4641,11 +4641,11 @@
       "item_symbol": "IBAR"
     },
     {
-      "timestamp": "2026-12-26T17:17:00Z",
+      "timestamp": "2026-12-26T18:51:51Z",
       "type": "work_order",
       "resource": "RESEARCH",
       "quantity": 100.0,
-      "value_dec": 435.496936,
+      "value_dec": 444.228899,
       "work_order_id": 8563,
       "item_symbol": "RESEARCH"
     },
@@ -4871,45 +4871,45 @@
       "timestamp": "2026-12-01T23:59:59Z",
       "epoch": 1796169599,
       "category": "lp_fee",
-      "net_dec": 1.072928,
+      "net_dec": 1.071279,
       "description": "Estimeret LP-fee GRAIN (2026-12-01)",
       "resource": "GRAIN",
       "pool_symbol": "GRAIN",
       "day": "2026-12-01",
-      "share_pct": 0.029897
+      "share_pct": 0.029851
     },
     {
       "timestamp": "2026-12-01T23:59:59Z",
       "epoch": 1796169599,
       "category": "lp_fee",
-      "net_dec": 198.531305,
+      "net_dec": 198.530396,
       "description": "Estimeret LP-fee VOUCHER (2026-12-01)",
       "resource": "VOUCHER",
       "pool_symbol": "VOUCHER",
       "day": "2026-12-01",
-      "share_pct": 0.209561
+      "share_pct": 0.20956
     },
     {
       "timestamp": "2026-12-02T23:59:59Z",
       "epoch": 1796255999,
       "category": "lp_fee",
-      "net_dec": 1.878062,
+      "net_dec": 1.875177,
       "description": "Estimeret LP-fee GRAIN (2026-12-02)",
       "resource": "GRAIN",
       "pool_symbol": "GRAIN",
       "day": "2026-12-02",
-      "share_pct": 0.029897
+      "share_pct": 0.029851
     },
     {
       "timestamp": "2026-12-02T23:59:59Z",
       "epoch": 1796255999,
       "category": "lp_fee",
-      "net_dec": 27.360099,
+      "net_dec": 27.359974,
       "description": "Estimeret LP-fee VOUCHER (2026-12-02)",
       "resource": "VOUCHER",
       "pool_symbol": "VOUCHER",
       "day": "2026-12-02",
-      "share_pct": 0.209561
+      "share_pct": 0.20956
     },
     {
       "timestamp": "2026-12-03T14:14:15Z",
@@ -5480,45 +5480,45 @@
       "timestamp": "2026-12-03T23:59:59Z",
       "epoch": 1796342399,
       "category": "lp_fee",
-      "net_dec": 1.174487,
+      "net_dec": 1.172683,
       "description": "Estimeret LP-fee GRAIN (2026-12-03)",
       "resource": "GRAIN",
       "pool_symbol": "GRAIN",
       "day": "2026-12-03",
-      "share_pct": 0.029897
+      "share_pct": 0.029851
     },
     {
       "timestamp": "2026-12-03T23:59:59Z",
       "epoch": 1796342399,
       "category": "lp_fee",
-      "net_dec": 24.343762,
+      "net_dec": 24.34365,
       "description": "Estimeret LP-fee VOUCHER (2026-12-03)",
       "resource": "VOUCHER",
       "pool_symbol": "VOUCHER",
       "day": "2026-12-03",
-      "share_pct": 0.209561
+      "share_pct": 0.20956
     },
     {
       "timestamp": "2026-12-04T23:59:59Z",
       "epoch": 1796428799,
       "category": "lp_fee",
-      "net_dec": 2.809943,
+      "net_dec": 2.805627,
       "description": "Estimeret LP-fee GRAIN (2026-12-04)",
       "resource": "GRAIN",
       "pool_symbol": "GRAIN",
       "day": "2026-12-04",
-      "share_pct": 0.029897
+      "share_pct": 0.029851
     },
     {
       "timestamp": "2026-12-04T23:59:59Z",
       "epoch": 1796428799,
       "category": "lp_fee",
-      "net_dec": 11.821619,
+      "net_dec": 11.821565,
       "description": "Estimeret LP-fee VOUCHER (2026-12-04)",
       "resource": "VOUCHER",
       "pool_symbol": "VOUCHER",
       "day": "2026-12-04",
-      "share_pct": 0.209561
+      "share_pct": 0.20956
     },
     {
       "timestamp": "2026-12-05T14:03:15Z",
@@ -5749,111 +5749,111 @@
       "timestamp": "2026-12-05T23:59:59Z",
       "epoch": 1796515199,
       "category": "lp_fee",
-      "net_dec": 1.244223,
+      "net_dec": 1.242312,
       "description": "Estimeret LP-fee GRAIN (2026-12-05)",
       "resource": "GRAIN",
       "pool_symbol": "GRAIN",
       "day": "2026-12-05",
-      "share_pct": 0.029897
+      "share_pct": 0.029851
     },
     {
       "timestamp": "2026-12-05T23:59:59Z",
       "epoch": 1796515199,
       "category": "lp_fee",
-      "net_dec": 41.195622,
+      "net_dec": 41.195433,
       "description": "Estimeret LP-fee VOUCHER (2026-12-05)",
       "resource": "VOUCHER",
       "pool_symbol": "VOUCHER",
       "day": "2026-12-05",
-      "share_pct": 0.209561
+      "share_pct": 0.20956
     },
     {
       "timestamp": "2026-12-06T23:59:59Z",
       "epoch": 1796601599,
       "category": "lp_fee",
-      "net_dec": 2.677159,
+      "net_dec": 2.673046,
       "description": "Estimeret LP-fee GRAIN (2026-12-06)",
       "resource": "GRAIN",
       "pool_symbol": "GRAIN",
       "day": "2026-12-06",
-      "share_pct": 0.029897
+      "share_pct": 0.029851
     },
     {
       "timestamp": "2026-12-06T23:59:59Z",
       "epoch": 1796601599,
       "category": "lp_fee",
-      "net_dec": 4.211922,
+      "net_dec": 4.211903,
       "description": "Estimeret LP-fee VOUCHER (2026-12-06)",
       "resource": "VOUCHER",
       "pool_symbol": "VOUCHER",
       "day": "2026-12-06",
-      "share_pct": 0.209561
+      "share_pct": 0.20956
     },
     {
       "timestamp": "2026-12-07T23:59:59Z",
       "epoch": 1796687999,
       "category": "lp_fee",
-      "net_dec": 1.328068,
+      "net_dec": 1.326028,
       "description": "Estimeret LP-fee GRAIN (2026-12-07)",
       "resource": "GRAIN",
       "pool_symbol": "GRAIN",
       "day": "2026-12-07",
-      "share_pct": 0.029897
+      "share_pct": 0.029851
     },
     {
       "timestamp": "2026-12-07T23:59:59Z",
       "epoch": 1796687999,
       "category": "lp_fee",
-      "net_dec": 5.596276,
+      "net_dec": 5.59625,
       "description": "Estimeret LP-fee VOUCHER (2026-12-07)",
       "resource": "VOUCHER",
       "pool_symbol": "VOUCHER",
       "day": "2026-12-07",
-      "share_pct": 0.209561
+      "share_pct": 0.20956
     },
     {
       "timestamp": "2026-12-08T23:59:59Z",
       "epoch": 1796774399,
       "category": "lp_fee",
-      "net_dec": 0.935014,
+      "net_dec": 0.933578,
       "description": "Estimeret LP-fee GRAIN (2026-12-08)",
       "resource": "GRAIN",
       "pool_symbol": "GRAIN",
       "day": "2026-12-08",
-      "share_pct": 0.029897
+      "share_pct": 0.029851
     },
     {
       "timestamp": "2026-12-08T23:59:59Z",
       "epoch": 1796774399,
       "category": "lp_fee",
-      "net_dec": 47.247147,
+      "net_dec": 47.24693,
       "description": "Estimeret LP-fee VOUCHER (2026-12-08)",
       "resource": "VOUCHER",
       "pool_symbol": "VOUCHER",
       "day": "2026-12-08",
-      "share_pct": 0.209561
+      "share_pct": 0.20956
     },
     {
       "timestamp": "2026-12-09T23:59:59Z",
       "epoch": 1796860799,
       "category": "lp_fee",
-      "net_dec": 2.08296,
+      "net_dec": 2.079761,
       "description": "Estimeret LP-fee GRAIN (2026-12-09)",
       "resource": "GRAIN",
       "pool_symbol": "GRAIN",
       "day": "2026-12-09",
-      "share_pct": 0.029897
+      "share_pct": 0.029851
     },
     {
       "timestamp": "2026-12-09T23:59:59Z",
       "epoch": 1796860799,
       "category": "lp_fee",
-      "net_dec": 9.140448,
+      "net_dec": 9.140406,
       "description": "Estimeret LP-fee VOUCHER (2026-12-09)",
       "resource": "VOUCHER",
       "pool_symbol": "VOUCHER",
       "day": "2026-12-09",
-      "share_pct": 0.209561
+      "share_pct": 0.20956
     },
     {
       "timestamp": "2026-12-10T19:48:15Z",
@@ -6448,111 +6448,111 @@
       "timestamp": "2026-12-10T23:59:59Z",
       "epoch": 1796947199,
       "category": "lp_fee",
-      "net_dec": 1.571734,
+      "net_dec": 1.569319,
       "description": "Estimeret LP-fee GRAIN (2026-12-10)",
       "resource": "GRAIN",
       "pool_symbol": "GRAIN",
       "day": "2026-12-10",
-      "share_pct": 0.029897
+      "share_pct": 0.029851
     },
     {
       "timestamp": "2026-12-10T23:59:59Z",
       "epoch": 1796947199,
       "category": "lp_fee",
-      "net_dec": 2.710918,
+      "net_dec": 2.710906,
       "description": "Estimeret LP-fee VOUCHER (2026-12-10)",
       "resource": "VOUCHER",
       "pool_symbol": "VOUCHER",
       "day": "2026-12-10",
-      "share_pct": 0.209561
+      "share_pct": 0.20956
     },
     {
       "timestamp": "2026-12-11T23:59:59Z",
       "epoch": 1797033599,
       "category": "lp_fee",
-      "net_dec": 1.483922,
+      "net_dec": 1.481643,
       "description": "Estimeret LP-fee GRAIN (2026-12-11)",
       "resource": "GRAIN",
       "pool_symbol": "GRAIN",
       "day": "2026-12-11",
-      "share_pct": 0.029897
+      "share_pct": 0.029851
     },
     {
       "timestamp": "2026-12-11T23:59:59Z",
       "epoch": 1797033599,
       "category": "lp_fee",
-      "net_dec": 44.726365,
+      "net_dec": 44.72616,
       "description": "Estimeret LP-fee VOUCHER (2026-12-11)",
       "resource": "VOUCHER",
       "pool_symbol": "VOUCHER",
       "day": "2026-12-11",
-      "share_pct": 0.209561
+      "share_pct": 0.20956
     },
     {
       "timestamp": "2026-12-12T23:59:59Z",
       "epoch": 1797119999,
       "category": "lp_fee",
-      "net_dec": 0.903578,
+      "net_dec": 0.90219,
       "description": "Estimeret LP-fee GRAIN (2026-12-12)",
       "resource": "GRAIN",
       "pool_symbol": "GRAIN",
       "day": "2026-12-12",
-      "share_pct": 0.029897
+      "share_pct": 0.029851
     },
     {
       "timestamp": "2026-12-12T23:59:59Z",
       "epoch": 1797119999,
       "category": "lp_fee",
-      "net_dec": 4.598931,
+      "net_dec": 4.59891,
       "description": "Estimeret LP-fee VOUCHER (2026-12-12)",
       "resource": "VOUCHER",
       "pool_symbol": "VOUCHER",
       "day": "2026-12-12",
-      "share_pct": 0.209561
+      "share_pct": 0.20956
     },
     {
       "timestamp": "2026-12-13T23:59:59Z",
       "epoch": 1797206399,
       "category": "lp_fee",
-      "net_dec": 4.654908,
+      "net_dec": 4.647757,
       "description": "Estimeret LP-fee GRAIN (2026-12-13)",
       "resource": "GRAIN",
       "pool_symbol": "GRAIN",
       "day": "2026-12-13",
-      "share_pct": 0.029897
+      "share_pct": 0.029851
     },
     {
       "timestamp": "2026-12-13T23:59:59Z",
       "epoch": 1797206399,
       "category": "lp_fee",
-      "net_dec": 37.619571,
+      "net_dec": 37.619399,
       "description": "Estimeret LP-fee VOUCHER (2026-12-13)",
       "resource": "VOUCHER",
       "pool_symbol": "VOUCHER",
       "day": "2026-12-13",
-      "share_pct": 0.209561
+      "share_pct": 0.20956
     },
     {
       "timestamp": "2026-12-14T23:59:59Z",
       "epoch": 1797292799,
       "category": "lp_fee",
-      "net_dec": 5.486977,
+      "net_dec": 5.478548,
       "description": "Estimeret LP-fee GRAIN (2026-12-14)",
       "resource": "GRAIN",
       "pool_symbol": "GRAIN",
       "day": "2026-12-14",
-      "share_pct": 0.029897
+      "share_pct": 0.029851
     },
     {
       "timestamp": "2026-12-14T23:59:59Z",
       "epoch": 1797292799,
       "category": "lp_fee",
-      "net_dec": 27.872617,
+      "net_dec": 27.872489,
       "description": "Estimeret LP-fee VOUCHER (2026-12-14)",
       "resource": "VOUCHER",
       "pool_symbol": "VOUCHER",
       "day": "2026-12-14",
-      "share_pct": 0.209561
+      "share_pct": 0.20956
     },
     {
       "timestamp": "2026-12-15T06:15:09Z",
@@ -6933,23 +6933,23 @@
       "timestamp": "2026-12-15T23:59:59Z",
       "epoch": 1797379199,
       "category": "lp_fee",
-      "net_dec": 1.776407,
+      "net_dec": 1.773678,
       "description": "Estimeret LP-fee GRAIN (2026-12-15)",
       "resource": "GRAIN",
       "pool_symbol": "GRAIN",
       "day": "2026-12-15",
-      "share_pct": 0.029897
+      "share_pct": 0.029851
     },
     {
       "timestamp": "2026-12-15T23:59:59Z",
       "epoch": 1797379199,
       "category": "lp_fee",
-      "net_dec": 20.125992,
+      "net_dec": 20.1259,
       "description": "Estimeret LP-fee VOUCHER (2026-12-15)",
       "resource": "VOUCHER",
       "pool_symbol": "VOUCHER",
       "day": "2026-12-15",
-      "share_pct": 0.209561
+      "share_pct": 0.20956
     },
     {
       "timestamp": "2026-12-16T20:35:33Z",
@@ -7698,89 +7698,89 @@
       "timestamp": "2026-12-16T23:59:59Z",
       "epoch": 1797465599,
       "category": "lp_fee",
-      "net_dec": 2.419631,
+      "net_dec": 2.415914,
       "description": "Estimeret LP-fee GRAIN (2026-12-16)",
       "resource": "GRAIN",
       "pool_symbol": "GRAIN",
       "day": "2026-12-16",
-      "share_pct": 0.029897
+      "share_pct": 0.029851
     },
     {
       "timestamp": "2026-12-16T23:59:59Z",
       "epoch": 1797465599,
       "category": "lp_fee",
-      "net_dec": 38.745306,
+      "net_dec": 38.745129,
       "description": "Estimeret LP-fee VOUCHER (2026-12-16)",
       "resource": "VOUCHER",
       "pool_symbol": "VOUCHER",
       "day": "2026-12-16",
-      "share_pct": 0.209561
+      "share_pct": 0.20956
     },
     {
       "timestamp": "2026-12-17T23:59:59Z",
       "epoch": 1797551999,
       "category": "lp_fee",
-      "net_dec": 3.716785,
+      "net_dec": 3.711075,
       "description": "Estimeret LP-fee GRAIN (2026-12-17)",
       "resource": "GRAIN",
       "pool_symbol": "GRAIN",
       "day": "2026-12-17",
-      "share_pct": 0.029897
+      "share_pct": 0.029851
     },
     {
       "timestamp": "2026-12-17T23:59:59Z",
       "epoch": 1797551999,
       "category": "lp_fee",
-      "net_dec": 54.903162,
+      "net_dec": 54.90291,
       "description": "Estimeret LP-fee VOUCHER (2026-12-17)",
       "resource": "VOUCHER",
       "pool_symbol": "VOUCHER",
       "day": "2026-12-17",
-      "share_pct": 0.209561
+      "share_pct": 0.20956
     },
     {
       "timestamp": "2026-12-18T23:59:59Z",
       "epoch": 1797638399,
       "category": "lp_fee",
-      "net_dec": 2.236742,
+      "net_dec": 2.233306,
       "description": "Estimeret LP-fee GRAIN (2026-12-18)",
       "resource": "GRAIN",
       "pool_symbol": "GRAIN",
       "day": "2026-12-18",
-      "share_pct": 0.029897
+      "share_pct": 0.029851
     },
     {
       "timestamp": "2026-12-18T23:59:59Z",
       "epoch": 1797638399,
       "category": "lp_fee",
-      "net_dec": 20.749406,
+      "net_dec": 20.749311,
       "description": "Estimeret LP-fee VOUCHER (2026-12-18)",
       "resource": "VOUCHER",
       "pool_symbol": "VOUCHER",
       "day": "2026-12-18",
-      "share_pct": 0.209561
+      "share_pct": 0.20956
     },
     {
       "timestamp": "2026-12-19T23:59:59Z",
       "epoch": 1797724799,
       "category": "lp_fee",
-      "net_dec": 1.848057,
+      "net_dec": 1.845218,
       "description": "Estimeret LP-fee GRAIN (2026-12-19)",
       "resource": "GRAIN",
       "pool_symbol": "GRAIN",
       "day": "2026-12-19",
-      "share_pct": 0.029897
+      "share_pct": 0.029851
     },
     {
       "timestamp": "2026-12-19T23:59:59Z",
       "epoch": 1797724799,
       "category": "lp_fee",
-      "net_dec": 7.060791,
+      "net_dec": 7.060759,
       "description": "Estimeret LP-fee VOUCHER (2026-12-19)",
       "resource": "VOUCHER",
       "pool_symbol": "VOUCHER",
       "day": "2026-12-19",
-      "share_pct": 0.209561
+      "share_pct": 0.20956
     },
     {
       "timestamp": "2026-12-20T20:28:00Z",
@@ -8036,23 +8036,23 @@
       "timestamp": "2026-12-20T23:59:59Z",
       "epoch": 1797811199,
       "category": "lp_fee",
-      "net_dec": 1.633414,
+      "net_dec": 1.630905,
       "description": "Estimeret LP-fee GRAIN (2026-12-20)",
       "resource": "GRAIN",
       "pool_symbol": "GRAIN",
       "day": "2026-12-20",
-      "share_pct": 0.029897
+      "share_pct": 0.029851
     },
     {
       "timestamp": "2026-12-20T23:59:59Z",
       "epoch": 1797811199,
       "category": "lp_fee",
-      "net_dec": 53.48925,
+      "net_dec": 53.489005,
       "description": "Estimeret LP-fee VOUCHER (2026-12-20)",
       "resource": "VOUCHER",
       "pool_symbol": "VOUCHER",
       "day": "2026-12-20",
-      "share_pct": 0.209561
+      "share_pct": 0.20956
     },
     {
       "timestamp": "2026-12-21T09:36:12Z",
@@ -8277,23 +8277,23 @@
       "timestamp": "2026-12-21T23:59:59Z",
       "epoch": 1797897599,
       "category": "lp_fee",
-      "net_dec": 4.627141,
+      "net_dec": 4.620033,
       "description": "Estimeret LP-fee GRAIN (2026-12-21)",
       "resource": "GRAIN",
       "pool_symbol": "GRAIN",
       "day": "2026-12-21",
-      "share_pct": 0.029897
+      "share_pct": 0.029851
     },
     {
       "timestamp": "2026-12-21T23:59:59Z",
       "epoch": 1797897599,
       "category": "lp_fee",
-      "net_dec": 31.203815,
+      "net_dec": 31.203672,
       "description": "Estimeret LP-fee VOUCHER (2026-12-21)",
       "resource": "VOUCHER",
       "pool_symbol": "VOUCHER",
       "day": "2026-12-21",
-      "share_pct": 0.209561
+      "share_pct": 0.20956
     },
     {
       "timestamp": "2026-12-22T05:53:51Z",
@@ -9399,23 +9399,23 @@
       "timestamp": "2026-12-22T23:59:59Z",
       "epoch": 1797983999,
       "category": "lp_fee",
-      "net_dec": 4.673249,
+      "net_dec": 4.66607,
       "description": "Estimeret LP-fee GRAIN (2026-12-22)",
       "resource": "GRAIN",
       "pool_symbol": "GRAIN",
       "day": "2026-12-22",
-      "share_pct": 0.029897
+      "share_pct": 0.029851
     },
     {
       "timestamp": "2026-12-22T23:59:59Z",
       "epoch": 1797983999,
       "category": "lp_fee",
-      "net_dec": 22.623002,
+      "net_dec": 22.622898,
       "description": "Estimeret LP-fee VOUCHER (2026-12-22)",
       "resource": "VOUCHER",
       "pool_symbol": "VOUCHER",
       "day": "2026-12-22",
-      "share_pct": 0.209561
+      "share_pct": 0.20956
     },
     {
       "timestamp": "2026-12-23T06:19:45Z",
@@ -9877,23 +9877,23 @@
       "timestamp": "2026-12-23T23:59:59Z",
       "epoch": 1798070399,
       "category": "lp_fee",
-      "net_dec": 2.631698,
+      "net_dec": 2.627655,
       "description": "Estimeret LP-fee GRAIN (2026-12-23)",
       "resource": "GRAIN",
       "pool_symbol": "GRAIN",
       "day": "2026-12-23",
-      "share_pct": 0.029897
+      "share_pct": 0.029851
     },
     {
       "timestamp": "2026-12-23T23:59:59Z",
       "epoch": 1798070399,
       "category": "lp_fee",
-      "net_dec": 45.092273,
+      "net_dec": 45.092067,
       "description": "Estimeret LP-fee VOUCHER (2026-12-23)",
       "resource": "VOUCHER",
       "pool_symbol": "VOUCHER",
       "day": "2026-12-23",
-      "share_pct": 0.209561
+      "share_pct": 0.20956
     },
     {
       "timestamp": "2026-12-24T06:31:24Z",
@@ -10507,23 +10507,23 @@
       "timestamp": "2026-12-24T23:59:59Z",
       "epoch": 1798156799,
       "category": "lp_fee",
-      "net_dec": 3.458639,
+      "net_dec": 3.453326,
       "description": "Estimeret LP-fee GRAIN (2026-12-24)",
       "resource": "GRAIN",
       "pool_symbol": "GRAIN",
       "day": "2026-12-24",
-      "share_pct": 0.029897
+      "share_pct": 0.029851
     },
     {
       "timestamp": "2026-12-24T23:59:59Z",
       "epoch": 1798156799,
       "category": "lp_fee",
-      "net_dec": 17.978247,
+      "net_dec": 17.978164,
       "description": "Estimeret LP-fee VOUCHER (2026-12-24)",
       "resource": "VOUCHER",
       "pool_symbol": "VOUCHER",
       "day": "2026-12-24",
-      "share_pct": 0.209561
+      "share_pct": 0.20956
     },
     {
       "timestamp": "2026-12-25T07:16:03Z",
@@ -11157,23 +11157,23 @@
       "timestamp": "2026-12-25T23:59:59Z",
       "epoch": 1798243199,
       "category": "lp_fee",
-      "net_dec": 1.118627,
+      "net_dec": 1.116908,
       "description": "Estimeret LP-fee GRAIN (2026-12-25)",
       "resource": "GRAIN",
       "pool_symbol": "GRAIN",
       "day": "2026-12-25",
-      "share_pct": 0.029897
+      "share_pct": 0.029851
     },
     {
       "timestamp": "2026-12-25T23:59:59Z",
       "epoch": 1798243199,
       "category": "lp_fee",
-      "net_dec": 21.693047,
+      "net_dec": 21.692948,
       "description": "Estimeret LP-fee VOUCHER (2026-12-25)",
       "resource": "VOUCHER",
       "pool_symbol": "VOUCHER",
       "day": "2026-12-25",
-      "share_pct": 0.209561
+      "share_pct": 0.20956
     },
     {
       "timestamp": "2026-12-26T06:45:00Z",
@@ -12064,39 +12064,39 @@
       "price_dec": 0.0170102626
     },
     {
-      "timestamp": "2026-12-26T17:17:00Z",
-      "epoch": 1798305420,
+      "timestamp": "2026-12-26T18:51:51Z",
+      "epoch": 1798311111,
       "category": "work_order_output",
-      "net_dec": 3919.472422,
-      "description": "Work order #8563 output RESEARCH (ready_unclaimed)",
+      "net_dec": 3998.06009,
+      "description": "Work order #8563 output RESEARCH (claimed)",
       "resource": "RESEARCH",
       "work_order_id": 8563,
       "item_symbol": "RESEARCH",
       "quantity": 900.0,
-      "price_dec": 4.3549693582,
-      "state": "ready_unclaimed"
+      "price_dec": 4.4422889884,
+      "state": "claimed"
     },
     {
-      "timestamp": "2026-12-26T17:20:45.333872Z",
-      "epoch": 1798305645,
+      "timestamp": "2026-12-26T23:20:45.677767Z",
+      "epoch": 1798327245,
       "category": "lp_fee",
-      "net_dec": 0.673111,
+      "net_dec": 1.592265,
       "description": "Estimeret LP-fee GRAIN (2026-12-26)",
       "resource": "GRAIN",
       "pool_symbol": "GRAIN",
       "day": "2026-12-26",
-      "share_pct": 0.029897
+      "share_pct": 0.029851
     },
     {
-      "timestamp": "2026-12-26T17:20:45.333872Z",
-      "epoch": 1798305645,
+      "timestamp": "2026-12-26T23:20:45.677767Z",
+      "epoch": 1798327245,
       "category": "lp_fee",
-      "net_dec": 166.049757,
+      "net_dec": 228.288154,
       "description": "Estimeret LP-fee VOUCHER (2026-12-26)",
       "resource": "VOUCHER",
       "pool_symbol": "VOUCHER",
       "day": "2026-12-26",
-      "share_pct": 0.209561
+      "share_pct": 0.20956
     }
   ],
   "limitations": [

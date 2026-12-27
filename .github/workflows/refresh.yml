@@ -1,0 +1,42 @@
+name: Refresh land P&L
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: land-pnl-refresh
+  cancel-in-progress: true
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Refresh land price + P&L data
+        run: |
+          python3 scripts/pool_snapshot.py
+          python3 scripts/index_land_swaps.py --incremental --chunk 1000 --workers 6
+          python3 scripts/build_price_series.py
+          python3 scripts/land_pnl_collect.py
+          python3 scripts/land_pnl_build.py
+          python3 scripts/land_pnl_dashboard.py
+          cp data/land_pnl_dashboard.html index.html
+          cp data/land_pnl.json land_pnl.json
+      - name: Commit updated data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "No changes"
+          else
+            git commit -m "Refresh land P&L $(date -u +%FT%TZ)"
+            git push
+          fi

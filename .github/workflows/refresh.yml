@@ -2,6 +2,8 @@ name: Refresh land P&L
 
 on:
   workflow_dispatch:
+  schedule:
+    - cron: '20 */6 * * *'
 
 permissions:
   contents: write

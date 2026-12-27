@@ -623,6 +623,31 @@ function bindRange() {
   });
 }
 
+const PNL_GH_TOKEN_KEY = 'pnl_gh_token_v1';
+const PNL_DISPATCH_URL = 'https://api.github.com/repos/GranGusto/splinterlands-land-pnl/actions/workflows/refresh.yml/dispatches';
+const sleep = (ms) => new Promise(resolve => setTimeout(resolve, ms));
+
+function applyPnlPayload(payload) {
+  if (!payload || !Array.isArray(payload.events) || !payload.period_start || !payload.period_end) {
+    throw new Error('Ugyldigt P&L-datasæt');
+  }
+  DATA = payload;
+  PERIOD_START = toEpoch(DATA.period_start);
+  PERIOD_END = toEpoch(DATA.period_end);
+  renderMethod();
+  applyRange();
+}
+
+async function fetchPublishedPnl() {
+  const resp = await fetch(`land_pnl.json?t=${Date.now()}`, {cache: 'no-store'});
+  if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
+  const payload = await resp.json();
+  if (!payload || !Array.isArray(payload.events) || !payload.period_start || !payload.period_end) {
+    throw new Error('Ugyldigt P&L-datasæt');
+  }
+  return payload;
+}
+
 async function refreshLandPnl() {
   const btn = $('refreshPnl');
   const status = $('refreshPnlStatus');
@@ -630,21 +655,66 @@ async function refreshLandPnl() {
   btn.disabled = true;
   btn.classList.add('loading');
   status.className = 'refresh-status';
-  status.textContent = 'Henter seneste P&L-data…';
+  status.textContent = 'Forbereder refresh…';
   try {
-    const resp = await fetch(`land_pnl.json?t=${Date.now()}`, {cache: 'no-store'});
-    if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
-    const payload = await resp.json();
-    if (!payload || !Array.isArray(payload.events) || !payload.period_start || !payload.period_end) {
-      throw new Error('Ugyldigt P&L-datasæt');
+    let token = '';
+    try { token = (localStorage.getItem(PNL_GH_TOKEN_KEY) || '').trim(); } catch (err) { token = ''; }
+    if (!token) {
+      const entered = window.prompt(
+        'Indtast fine-grained GitHub-token med Actions: Read and write på GranGusto/splinterlands-land-pnl. Token gemmes kun i denne browser:'
+      );
+      token = entered ? entered.trim().replace(/^Bearer\s+/i, '') : '';
+      if (token) {
+        try { localStorage.setItem(PNL_GH_TOKEN_KEY, token); } catch (err) { /* ignore */ }
+      }
     }
-    DATA = payload;
-    PERIOD_START = toEpoch(DATA.period_start);
-    PERIOD_END = toEpoch(DATA.period_end);
-    renderMethod();
-    applyRange();
-    status.className = 'refresh-status ok';
-    status.textContent = `Opdateret ${new Date().toLocaleTimeString('da-DK')} · ${DATA.events.length.toLocaleString('da-DK')} events`;
+
+    if (!token) {
+      status.textContent = 'Intet token – henter seneste publicerede data…';
+      const payload = await fetchPublishedPnl();
+      applyPnlPayload(payload);
+      status.className = 'refresh-status ok';
+      status.textContent = 'Rebuild ikke trigget (intet token) – hentede seneste publicerede data.';
+      return;
+    }
+
+    status.textContent = 'Trigger GitHub rebuild…';
+    const dispatch = await fetch(PNL_DISPATCH_URL, {
+      method: 'POST',
+      headers: {
+        'Accept': 'application/vnd.github+json',
+        'Authorization': `Bearer ${token}`,
+        'Content-Type': 'application/json',
+      },
+      body: JSON.stringify({ref: 'main'}),
+    });
+    if (dispatch.status === 401 || dispatch.status === 403) {
+      try { localStorage.removeItem(PNL_GH_TOKEN_KEY); } catch (err) { /* ignore */ }
+      throw new Error(`GitHub afviste token (HTTP ${dispatch.status}) – token ryddet. Opret et nyt fine-grained token med Actions: Read and write.`);
+    }
+    if (dispatch.status !== 204) {
+      throw new Error(`GitHub dispatch fejlede (HTTP ${dispatch.status})`);
+    }
+
+    const baseline = Date.parse(DATA.generated_at || '') || 0;
+    status.textContent = 'Rebuild startet – venter på nye data…';
+    for (let attempt = 1; attempt <= 36; attempt++) {
+      await sleep(5000);
+      status.textContent = `Rebuild startet – venter på nye data… (${attempt * 5}s)`;
+      try {
+        const candidate = await fetchPublishedPnl();
+        const candidateTs = Date.parse(candidate.generated_at || '') || 0;
+        if (candidateTs > baseline) {
+          applyPnlPayload(candidate);
+          status.className = 'refresh-status ok';
+          status.textContent = `Rebuild færdig · opdateret ${new Date().toLocaleTimeString('da-DK')} · ${DATA.events.length.toLocaleString('da-DK')} events`;
+          return;
+        }
+      } catch (pollErr) {
+        // Keep polling; Pages may still be publishing the new JSON.
+      }
+    }
+    throw new Error('Rebuild tog over 3 min – nye data blev ikke fundet endnu. Prøv igen om lidt.');
   } catch (err) {
     status.className = 'refresh-status error';
     status.textContent = `Kunne ikke hente P&L-data: ${err && err.message ? err.message : 'ukendt fejl'}`;

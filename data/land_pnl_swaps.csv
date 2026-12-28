@@ -67,4 +67,4 @@ timestamp,trade_type,from_symbol,to_symbol,resource_symbol,in_amount,out_amount,
 2026-12-28T05:43:57Z,dec_to_resource,,,KARNMIX,,,165.934,,,165.934,159.088033,-6.845967
 2026-12-28T05:45:09Z,dec_to_resource,,,IRON,,,201.77,,,201.77,193.023235,-8.746765
 2026-12-28T05:45:30Z,dec_to_resource,,,IRON,,,310.423,,,310.423,296.958823,-13.464177
-2026-12-28T06:12:57Z,dec_to_resource,,,ESSENCE,,,2298.964,,,2298.964,2259.606277,-39.357723
+2026-12-28T06:12:57Z,dec_to_resource,,,ESSENCE,,,2298.964,,,2298.964,2265.070711,-33.893289

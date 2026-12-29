@@ -1,8 +1,8 @@
 {
   "player": "punger",
   "period_start": "2026-12-01T00:00:00Z",
-  "period_end": "2026-12-29T06:03:30.774159Z",
-  "generated_at": "2026-12-29T06:03:31Z",
+  "period_end": "2026-12-29T07:26:47.245544Z",
+  "generated_at": "2026-12-29T07:26:47Z",
   "sources": [
     "Hive custom_json sm_land_operation (Punger operations)",
     "Hive custom_json sm_place_work_order / sm_claim_work_orders / sm_set_building_props / sm_speed_up_work_order",
@@ -14,15 +14,15 @@
   "summary": {
     "harvest_income_dec": 42762.17,
     "harvest_food_dec": -11993.52,
-    "work_order_inputs_dec": -58111.41,
+    "work_order_inputs_dec": -58129.67,
     "work_order_outputs_dec": 57813.59,
-    "active_wip_cost_dec": 5048.1,
+    "active_wip_cost_dec": 5066.35,
     "ready_unclaimed_outputs_dec": 0,
-    "operating_result_dec": 30470.83,
-    "swap_result_dec": -1060.59,
+    "operating_result_dec": 30452.57,
+    "swap_result_dec": -1073.86,
     "transfer_result_dec": -155.46,
-    "lp_fee_income_dec": 1209.7,
-    "total_net_dec": 30464.48,
+    "lp_fee_income_dec": 1210.05,
+    "total_net_dec": 30433.3,
     "taxes_memo_dec": 11183.83,
     "harvest_tax_dec": 4760.1,
     "work_order_tax_dec": 6423.73,
@@ -34,16 +34,16 @@
     "bib_used": 5,
     "time_crystals_speedup": 11,
     "dec_staked_total": 818334,
-    "lp_position_value_dec": 200128.27,
-    "inventory_value_dec": 651130.68
+    "lp_position_value_dec": 201032.61,
+    "inventory_value_dec": 773383.19
   },
   "by_category": {
     "harvest_food": -11993.52,
     "harvest_income": 42762.17,
-    "lp_fee": 1209.7,
-    "swap": -1060.59,
+    "lp_fee": 1210.05,
+    "swap": -1073.86,
     "transfer": -155.46,
-    "work_order_input": -58111.41,
+    "work_order_input": -58129.67,
     "work_order_output": 57813.59
   },
   "by_resource": [
@@ -97,18 +97,18 @@
       "qty_in": 10363.857698,
       "qty_out": 27150.0,
       "value_in_dec": 1623.56,
-      "value_out_dec": 4124.7,
+      "value_out_dec": 4105.08,
       "qty_net": -16786.142302,
-      "value_net_dec": -2501.139368
+      "value_net_dec": -2481.521511
     },
     {
       "resource": "KARNMIX",
       "qty_in": 10719.0,
       "qty_out": 14697.5,
       "value_in_dec": 17333.57,
-      "value_out_dec": 25282.22,
+      "value_out_dec": 25320.12,
       "qty_net": -3978.5,
-      "value_net_dec": -7948.651851
+      "value_net_dec": -7986.545676
     },
     {
       "resource": "PIE",
@@ -232,9 +232,9 @@
       "qty_in": 186920.302706,
       "qty_out": 57083.5,
       "value_in_dec": 3823.13,
-      "value_out_dec": 1002.53,
+      "value_out_dec": 1002.51,
       "qty_net": 129836.802706,
-      "value_net_dec": 2820.600902
+      "value_net_dec": 2820.620698
     }
   ],
   "daily": [
@@ -493,11 +493,11 @@
     {
       "date": "2026-12-29",
       "harvest_dec": 63.61,
-      "work_order_dec": 798.12,
-      "swap_transfer_dec": -10.4,
-      "lp_fee_dec": 6.49,
-      "net_dec": 857.82,
-      "cumulative_net_dec": 30464.48
+      "work_order_dec": 779.86,
+      "swap_transfer_dec": -23.68,
+      "lp_fee_dec": 6.83,
+      "net_dec": 826.63,
+      "cumulative_net_dec": 30433.3
     }
   ],
   "work_orders": [
@@ -1830,23 +1830,23 @@
         {
           "resource": "IRON",
           "quantity": 3550.0,
-          "price_dec": 0.1478625,
-          "value_dec": 524.911875
+          "price_dec": 0.1423363431,
+          "value_dec": 505.294018
         },
         {
           "resource": "KARNMIX",
           "quantity": 887.5,
-          "price_dec": 1.45328,
-          "value_dec": 1289.786
+          "price_dec": 1.4959772673,
+          "value_dec": 1327.679825
         },
         {
           "resource": "WOOD",
           "quantity": 355.0,
-          "price_dec": 0.017,
-          "value_dec": 6.035
+          "price_dec": 0.016944236,
+          "value_dec": 6.015204
         }
       ],
-      "input_value_dec": 1820.732875,
+      "input_value_dec": 1838.989047,
       "output_value_dec": 0.0,
       "tax_value_dec": 0.0,
       "time_crystals_used": 0
@@ -2663,9 +2663,9 @@
       "in_amount": 83.734,
       "out_amount": 3200.0,
       "dec_leg": 479.152,
-      "value_sent_dec": 483.564316,
-      "value_received_dec": 473.16,
-      "net_dec": -10.404316,
+      "value_sent_dec": 479.152,
+      "value_received_dec": 455.476298,
+      "net_dec": -23.675702,
       "from_region": "PR-GLL-115",
       "to_region": "PR-GLL-115"
     }
@@ -2675,14 +2675,14 @@
       "token": "DEC-GRAIN",
       "pool_symbol": "GRAIN",
       "shares": 102325.81,
-      "total_shares": 342279146.164,
+      "total_shares": 342279774.556,
       "share_pct": 0.029895,
-      "resource_share": 1752797.762843,
-      "dec_share": 13120.918742,
-      "reserve_value_dec": 87745348.45,
-      "position_value_dec": 26231.85,
-      "estimated_fee_income_dec": 65.05,
-      "pool_lp_fee_volume_dec": 217605.59,
+      "resource_share": 1750832.932058,
+      "dec_share": 13135.892717,
+      "reserve_value_dec": 90791834.51,
+      "position_value_dec": 27142.56,
+      "estimated_fee_income_dec": 65.32,
+      "pool_lp_fee_volume_dec": 218480.48,
       "deposits_in_period": 0,
       "withdrawals_in_period": 0,
       "note": "Ingen add/remove liquidity-ops fundet for punger i perioden; share antages uændret."
@@ -2693,12 +2693,12 @@
       "shares": 7847.764,
       "total_shares": 3751781.632,
       "share_pct": 0.209174,
-      "resource_share": 3875.487821,
-      "dec_share": 86948.223604,
-      "reserve_value_dec": 83134686.08,
-      "position_value_dec": 173896.42,
-      "estimated_fee_income_dec": 1144.65,
-      "pool_lp_fee_volume_dec": 547222.53,
+      "resource_share": 3875.637705,
+      "dec_share": 86945.038057,
+      "reserve_value_dec": 83131639.5,
+      "position_value_dec": 173890.05,
+      "estimated_fee_income_dec": 1144.73,
+      "pool_lp_fee_volume_dec": 547262.6,
       "deposits_in_period": 0,
       "withdrawals_in_period": 0,
       "note": "Ingen add/remove liquidity-ops fundet for punger i perioden; share antages uændret."
@@ -2708,176 +2708,176 @@
     {
       "date": "2026-12-01",
       "pool_symbol": "GRAIN",
-      "fee_dec": 1.072862,
+      "fee_dec": 1.07286,
       "pool_fee_volume_dec": 143548.652053
     },
     {
       "date": "2026-12-02",
       "pool_symbol": "GRAIN",
-      "fee_dec": 1.877947,
+      "fee_dec": 1.877944,
       "pool_fee_volume_dec": 251268.850579
     },
     {
       "date": "2026-12-03",
       "pool_symbol": "GRAIN",
-      "fee_dec": 1.174415,
+      "fee_dec": 1.174413,
       "pool_fee_volume_dec": 157136.445737
     },
     {
       "date": "2026-12-04",
       "pool_symbol": "GRAIN",
-      "fee_dec": 2.809771,
+      "fee_dec": 2.809766,
       "pool_fee_volume_dec": 375946.645263
     },
     {
       "date": "2026-12-05",
       "pool_symbol": "GRAIN",
-      "fee_dec": 1.244147,
+      "fee_dec": 1.244145,
       "pool_fee_volume_dec": 166466.520947
     },
     {
       "date": "2026-12-06",
       "pool_symbol": "GRAIN",
-      "fee_dec": 2.676995,
+      "fee_dec": 2.67699,
       "pool_fee_volume_dec": 358181.233579
     },
     {
       "date": "2026-12-07",
       "pool_symbol": "GRAIN",
-      "fee_dec": 1.327987,
+      "fee_dec": 1.327984,
       "pool_fee_volume_dec": 177684.255
     },
     {
       "date": "2026-12-08",
       "pool_symbol": "GRAIN",
-      "fee_dec": 0.934957,
+      "fee_dec": 0.934955,
       "pool_fee_volume_dec": 125096.964263
     },
     {
       "date": "2026-12-09",
       "pool_symbol": "GRAIN",
-      "fee_dec": 2.082833,
+      "fee_dec": 2.082829,
       "pool_fee_volume_dec": 278682.482789
     },
     {
       "date": "2026-12-10",
       "pool_symbol": "GRAIN",
-      "fee_dec": 1.571638,
+      "fee_dec": 1.571635,
       "pool_fee_volume_dec": 210284.696053
     },
     {
       "date": "2026-12-11",
       "pool_symbol": "GRAIN",
-      "fee_dec": 1.483832,
+      "fee_dec": 1.483829,
       "pool_fee_volume_dec": 198536.265158
     },
     {
       "date": "2026-12-12",
       "pool_symbol": "GRAIN",
-      "fee_dec": 0.903523,
+      "fee_dec": 0.903521,
       "pool_fee_volume_dec": 120891.154105
     },
     {
       "date": "2026-12-13",
       "pool_symbol": "GRAIN",
-      "fee_dec": 4.654623,
+      "fee_dec": 4.654615,
       "pool_fee_volume_dec": 622787.326421
     },
     {
       "date": "2026-12-14",
       "pool_symbol": "GRAIN",
-      "fee_dec": 5.486641,
+      "fee_dec": 5.486631,
       "pool_fee_volume_dec": 734111.117895
     },
     {
       "date": "2026-12-15",
       "pool_symbol": "GRAIN",
-      "fee_dec": 1.776298,
+      "fee_dec": 1.776295,
       "pool_fee_volume_dec": 237668.244368
     },
     {
       "date": "2026-12-16",
       "pool_symbol": "GRAIN",
-      "fee_dec": 2.419483,
+      "fee_dec": 2.419478,
       "pool_fee_volume_dec": 323726.140211
     },
     {
       "date": "2026-12-17",
       "pool_symbol": "GRAIN",
-      "fee_dec": 3.716557,
+      "fee_dec": 3.71655,
       "pool_fee_volume_dec": 497274.321316
     },
     {
       "date": "2026-12-18",
       "pool_symbol": "GRAIN",
-      "fee_dec": 2.236605,
+      "fee_dec": 2.236601,
       "pool_fee_volume_dec": 299257.193526
     },
     {
       "date": "2026-12-19",
       "pool_symbol": "GRAIN",
-      "fee_dec": 1.847944,
+      "fee_dec": 1.847941,
       "pool_fee_volume_dec": 247254.424053
     },
     {
       "date": "2026-12-20",
       "pool_symbol": "GRAIN",
-      "fee_dec": 1.633314,
+      "fee_dec": 1.633311,
       "pool_fee_volume_dec": 218537.004211
     },
     {
       "date": "2026-12-21",
       "pool_symbol": "GRAIN",
-      "fee_dec": 4.626858,
+      "fee_dec": 4.626849,
       "pool_fee_volume_dec": 619072.313737
     },
     {
       "date": "2026-12-22",
       "pool_symbol": "GRAIN",
-      "fee_dec": 4.672963,
+      "fee_dec": 4.672954,
       "pool_fee_volume_dec": 625241.136
     },
     {
       "date": "2026-12-23",
       "pool_symbol": "GRAIN",
-      "fee_dec": 2.631537,
+      "fee_dec": 2.631532,
       "pool_fee_volume_dec": 352098.904211
     },
     {
       "date": "2026-12-24",
       "pool_symbol": "GRAIN",
-      "fee_dec": 3.458427,
+      "fee_dec": 3.458421,
       "pool_fee_volume_dec": 462736.631895
     },
     {
       "date": "2026-12-25",
       "pool_symbol": "GRAIN",
-      "fee_dec": 1.118558,
+      "fee_dec": 1.118556,
       "pool_fee_volume_dec": 149662.769789
     },
     {
       "date": "2026-12-26",
       "pool_symbol": "GRAIN",
-      "fee_dec": 1.661076,
+      "fee_dec": 1.661073,
       "pool_fee_volume_dec": 222251.492684
     },
     {
       "date": "2026-12-27",
       "pool_symbol": "GRAIN",
-      "fee_dec": 2.545572,
+      "fee_dec": 2.545567,
       "pool_fee_volume_dec": 340596.818053
     },
     {
       "date": "2026-12-28",
       "pool_symbol": "GRAIN",
-      "fee_dec": 1.299173,
+      "fee_dec": 1.299171,
       "pool_fee_volume_dec": 173828.999632
     },
     {
       "date": "2026-12-29",
       "pool_symbol": "GRAIN",
-      "fee_dec": 0.107582,
-      "pool_fee_volume_dec": 14394.485579
+      "fee_dec": 0.369134,
+      "pool_fee_volume_dec": 49390.100895
     },
     {
       "date": "2026-12-01",
@@ -3050,8 +3050,8 @@
     {
       "date": "2026-12-29",
       "pool_symbol": "VOUCHER",
-      "fee_dec": 6.381233,
-      "pool_fee_volume_dec": 122027.069053
+      "fee_dec": 6.465063,
+      "pool_fee_volume_dec": 123630.140632
     }
   ],
   "inventory": [
@@ -3064,56 +3064,56 @@
     {
       "resource": "COPPER",
       "quantity": 52.109,
-      "price_dec": 0.607,
-      "value_dec": 31.63
+      "price_dec": 0.6017192308,
+      "value_dec": 31.35
     },
     {
       "resource": "ESSENCE",
       "quantity": 1084.087,
-      "price_dec": 2.48124,
-      "value_dec": 2689.88
+      "price_dec": 2.2197737635,
+      "value_dec": 2406.43
     },
     {
       "resource": "GRAIN",
       "quantity": 636240.797,
-      "price_dec": 0.0076776107,
-      "value_dec": 4884.81
+      "price_dec": 0.0075024902,
+      "value_dec": 4773.39
     },
     {
       "resource": "IBAR",
       "quantity": 569.666,
-      "price_dec": 5.775005564,
-      "value_dec": 3289.82
+      "price_dec": 5.73454,
+      "value_dec": 3266.77
     },
     {
       "resource": "IRON",
       "quantity": 4503.544,
-      "price_dec": 0.1478625,
-      "value_dec": 665.91
+      "price_dec": 0.1422013824,
+      "value_dec": 640.41
     },
     {
       "resource": "KARNMIX",
       "quantity": 116.511,
-      "price_dec": 1.45328,
-      "value_dec": 169.32
+      "price_dec": 1.4813100276,
+      "value_dec": 172.59
     },
     {
       "resource": "PIE",
       "quantity": 1.522,
-      "price_dec": 1.40875,
-      "value_dec": 2.14
+      "price_dec": 1.84726,
+      "value_dec": 2.81
     },
     {
       "resource": "PLANK",
       "quantity": 833.481,
-      "price_dec": 8.61,
-      "value_dec": 7176.27
+      "price_dec": 7.85033,
+      "value_dec": 6543.1
     },
     {
       "resource": "RESEARCH",
       "quantity": 151330.407,
-      "price_dec": 3.843224,
-      "value_dec": 581596.65
+      "price_dec": 4.6572969228,
+      "value_dec": 704790.64
     },
     {
       "resource": "RESEARCHP",
@@ -3130,56 +3130,56 @@
     {
       "resource": "SEED",
       "quantity": 3633.764,
-      "price_dec": 0.3809,
-      "value_dec": 1384.1
+      "price_dec": 0.35195,
+      "value_dec": 1278.9
     },
     {
       "resource": "SOUL",
       "quantity": 9.968,
-      "price_dec": 0.2655,
-      "value_dec": 2.65
+      "price_dec": 0.2455715465,
+      "value_dec": 2.45
     },
     {
       "resource": "SPARKSTONE",
       "quantity": 2389.811,
-      "price_dec": 0.26088,
-      "value_dec": 623.45
+      "price_dec": 0.2634921395,
+      "value_dec": 629.7
     },
     {
       "resource": "STONE",
       "quantity": 101765.019,
-      "price_dec": 0.0534382086,
-      "value_dec": 5438.14
+      "price_dec": 0.05411,
+      "value_dec": 5506.51
     },
     {
       "resource": "TIN",
       "quantity": 155.744,
-      "price_dec": 0.36,
-      "value_dec": 56.07
+      "price_dec": 0.35821,
+      "value_dec": 55.79
     },
     {
       "resource": "TRIFOIL",
       "quantity": 9.999,
-      "price_dec": 1.707,
-      "value_dec": 17.07
+      "price_dec": 1.65076,
+      "value_dec": 16.51
     },
     {
       "resource": "VANADIUM",
       "quantity": 2.062,
-      "price_dec": 3.599,
+      "price_dec": 3.59744,
       "value_dec": 7.42
     },
     {
       "resource": "VIRTULIUM",
       "quantity": 2007.462,
-      "price_dec": 0.30216,
-      "value_dec": 606.57
+      "price_dec": 0.2861049526,
+      "value_dec": 574.34
     },
     {
       "resource": "WOOD",
       "quantity": 327140.918,
-      "price_dec": 0.017,
-      "value_dec": 5561.4
+      "price_dec": 0.0175970176,
+      "value_dec": 5756.7
     }
   ],
   "taxes": [
@@ -6042,7 +6042,7 @@
       "timestamp": "2026-12-01T23:59:59Z",
       "epoch": 1796169599,
       "category": "lp_fee",
-      "net_dec": 1.072862,
+      "net_dec": 1.07286,
       "description": "Estimeret LP-fee GRAIN (2026-12-01)",
       "resource": "GRAIN",
       "pool_symbol": "GRAIN",
@@ -6064,7 +6064,7 @@
       "timestamp": "2026-12-02T23:59:59Z",
       "epoch": 1796255999,
       "category": "lp_fee",
-      "net_dec": 1.877947,
+      "net_dec": 1.877944,
       "description": "Estimeret LP-fee GRAIN (2026-12-02)",
       "resource": "GRAIN",
       "pool_symbol": "GRAIN",
@@ -6651,7 +6651,7 @@
       "timestamp": "2026-12-03T23:59:59Z",
       "epoch": 1796342399,
       "category": "lp_fee",
-      "net_dec": 1.174415,
+      "net_dec": 1.174413,
       "description": "Estimeret LP-fee GRAIN (2026-12-03)",
       "resource": "GRAIN",
       "pool_symbol": "GRAIN",
@@ -6673,7 +6673,7 @@
       "timestamp": "2026-12-04T23:59:59Z",
       "epoch": 1796428799,
       "category": "lp_fee",
-      "net_dec": 2.809771,
+      "net_dec": 2.809766,
       "description": "Estimeret LP-fee GRAIN (2026-12-04)",
       "resource": "GRAIN",
       "pool_symbol": "GRAIN",
@@ -6920,7 +6920,7 @@
       "timestamp": "2026-12-05T23:59:59Z",
       "epoch": 1796515199,
       "category": "lp_fee",
-      "net_dec": 1.244147,
+      "net_dec": 1.244145,
       "description": "Estimeret LP-fee GRAIN (2026-12-05)",
       "resource": "GRAIN",
       "pool_symbol": "GRAIN",
@@ -6942,7 +6942,7 @@
       "timestamp": "2026-12-06T23:59:59Z",
       "epoch": 1796601599,
       "category": "lp_fee",
-      "net_dec": 2.676995,
+      "net_dec": 2.67699,
       "description": "Estimeret LP-fee GRAIN (2026-12-06)",
       "resource": "GRAIN",
       "pool_symbol": "GRAIN",
@@ -6964,7 +6964,7 @@
       "timestamp": "2026-12-07T23:59:59Z",
       "epoch": 1796687999,
       "category": "lp_fee",
-      "net_dec": 1.327987,
+      "net_dec": 1.327984,
       "description": "Estimeret LP-fee GRAIN (2026-12-07)",
       "resource": "GRAIN",
       "pool_symbol": "GRAIN",
@@ -6986,7 +6986,7 @@
       "timestamp": "2026-12-08T23:59:59Z",
       "epoch": 1796774399,
       "category": "lp_fee",
-      "net_dec": 0.934957,
+      "net_dec": 0.934955,
       "description": "Estimeret LP-fee GRAIN (2026-12-08)",
       "resource": "GRAIN",
       "pool_symbol": "GRAIN",
@@ -7008,7 +7008,7 @@
       "timestamp": "2026-12-09T23:59:59Z",
       "epoch": 1796860799,
       "category": "lp_fee",
-      "net_dec": 2.082833,
+      "net_dec": 2.082829,
       "description": "Estimeret LP-fee GRAIN (2026-12-09)",
       "resource": "GRAIN",
       "pool_symbol": "GRAIN",
@@ -7619,7 +7619,7 @@
       "timestamp": "2026-12-10T23:59:59Z",
       "epoch": 1796947199,
       "category": "lp_fee",
-      "net_dec": 1.571638,
+      "net_dec": 1.571635,
       "description": "Estimeret LP-fee GRAIN (2026-12-10)",
       "resource": "GRAIN",
       "pool_symbol": "GRAIN",
@@ -7641,7 +7641,7 @@
       "timestamp": "2026-12-11T23:59:59Z",
       "epoch": 1797033599,
       "category": "lp_fee",
-      "net_dec": 1.483832,
+      "net_dec": 1.483829,
       "description": "Estimeret LP-fee GRAIN (2026-12-11)",
       "resource": "GRAIN",
       "pool_symbol": "GRAIN",
@@ -7663,7 +7663,7 @@
       "timestamp": "2026-12-12T23:59:59Z",
       "epoch": 1797119999,
       "category": "lp_fee",
-      "net_dec": 0.903523,
+      "net_dec": 0.903521,
       "description": "Estimeret LP-fee GRAIN (2026-12-12)",
       "resource": "GRAIN",
       "pool_symbol": "GRAIN",
@@ -7685,7 +7685,7 @@
       "timestamp": "2026-12-13T23:59:59Z",
       "epoch": 1797206399,
       "category": "lp_fee",
-      "net_dec": 4.654623,
+      "net_dec": 4.654615,
       "description": "Estimeret LP-fee GRAIN (2026-12-13)",
       "resource": "GRAIN",
       "pool_symbol": "GRAIN",
@@ -7707,7 +7707,7 @@
       "timestamp": "2026-12-14T23:59:59Z",
       "epoch": 1797292799,
       "category": "lp_fee",
-      "net_dec": 5.486641,
+      "net_dec": 5.486631,
       "description": "Estimeret LP-fee GRAIN (2026-12-14)",
       "resource": "GRAIN",
       "pool_symbol": "GRAIN",
@@ -8104,7 +8104,7 @@
       "timestamp": "2026-12-15T23:59:59Z",
       "epoch": 1797379199,
       "category": "lp_fee",
-      "net_dec": 1.776298,
+      "net_dec": 1.776295,
       "description": "Estimeret LP-fee GRAIN (2026-12-15)",
       "resource": "GRAIN",
       "pool_symbol": "GRAIN",
@@ -8869,7 +8869,7 @@
       "timestamp": "2026-12-16T23:59:59Z",
       "epoch": 1797465599,
       "category": "lp_fee",
-      "net_dec": 2.419483,
+      "net_dec": 2.419478,
       "description": "Estimeret LP-fee GRAIN (2026-12-16)",
       "resource": "GRAIN",
       "pool_symbol": "GRAIN",
@@ -8891,7 +8891,7 @@
       "timestamp": "2026-12-17T23:59:59Z",
       "epoch": 1797551999,
       "category": "lp_fee",
-      "net_dec": 3.716557,
+      "net_dec": 3.71655,
       "description": "Estimeret LP-fee GRAIN (2026-12-17)",
       "resource": "GRAIN",
       "pool_symbol": "GRAIN",
@@ -8913,7 +8913,7 @@
       "timestamp": "2026-12-18T23:59:59Z",
       "epoch": 1797638399,
       "category": "lp_fee",
-      "net_dec": 2.236605,
+      "net_dec": 2.236601,
       "description": "Estimeret LP-fee GRAIN (2026-12-18)",
       "resource": "GRAIN",
       "pool_symbol": "GRAIN",
@@ -8935,7 +8935,7 @@
       "timestamp": "2026-12-19T23:59:59Z",
       "epoch": 1797724799,
       "category": "lp_fee",
-      "net_dec": 1.847944,
+      "net_dec": 1.847941,
       "description": "Estimeret LP-fee GRAIN (2026-12-19)",
       "resource": "GRAIN",
       "pool_symbol": "GRAIN",
@@ -9207,7 +9207,7 @@
       "timestamp": "2026-12-20T23:59:59Z",
       "epoch": 1797811199,
       "category": "lp_fee",
-      "net_dec": 1.633314,
+      "net_dec": 1.633311,
       "description": "Estimeret LP-fee GRAIN (2026-12-20)",
       "resource": "GRAIN",
       "pool_symbol": "GRAIN",
@@ -9448,7 +9448,7 @@
       "timestamp": "2026-12-21T23:59:59Z",
       "epoch": 1797897599,
       "category": "lp_fee",
-      "net_dec": 4.626858,
+      "net_dec": 4.626849,
       "description": "Estimeret LP-fee GRAIN (2026-12-21)",
       "resource": "GRAIN",
       "pool_symbol": "GRAIN",
@@ -10570,7 +10570,7 @@
       "timestamp": "2026-12-22T23:59:59Z",
       "epoch": 1797983999,
       "category": "lp_fee",
-      "net_dec": 4.672963,
+      "net_dec": 4.672954,
       "description": "Estimeret LP-fee GRAIN (2026-12-22)",
       "resource": "GRAIN",
       "pool_symbol": "GRAIN",
@@ -11048,7 +11048,7 @@
       "timestamp": "2026-12-23T23:59:59Z",
       "epoch": 1798070399,
       "category": "lp_fee",
-      "net_dec": 2.631537,
+      "net_dec": 2.631532,
       "description": "Estimeret LP-fee GRAIN (2026-12-23)",
       "resource": "GRAIN",
       "pool_symbol": "GRAIN",
@@ -11678,7 +11678,7 @@
       "timestamp": "2026-12-24T23:59:59Z",
       "epoch": 1798156799,
       "category": "lp_fee",
-      "net_dec": 3.458427,
+      "net_dec": 3.458421,
       "description": "Estimeret LP-fee GRAIN (2026-12-24)",
       "resource": "GRAIN",
       "pool_symbol": "GRAIN",
@@ -12328,7 +12328,7 @@
       "timestamp": "2026-12-25T23:59:59Z",
       "epoch": 1798243199,
       "category": "lp_fee",
-      "net_dec": 1.118558,
+      "net_dec": 1.118556,
       "description": "Estimeret LP-fee GRAIN (2026-12-25)",
       "resource": "GRAIN",
       "pool_symbol": "GRAIN",
@@ -13251,7 +13251,7 @@
       "timestamp": "2026-12-26T23:59:59Z",
       "epoch": 1798329599,
       "category": "lp_fee",
-      "net_dec": 1.661076,
+      "net_dec": 1.661073,
       "description": "Estimeret LP-fee GRAIN (2026-12-26)",
       "resource": "GRAIN",
       "pool_symbol": "GRAIN",
@@ -13809,7 +13809,7 @@
       "timestamp": "2026-12-27T23:59:59Z",
       "epoch": 1798415999,
       "category": "lp_fee",
-      "net_dec": 2.545572,
+      "net_dec": 2.545567,
       "description": "Estimeret LP-fee GRAIN (2026-12-27)",
       "resource": "GRAIN",
       "pool_symbol": "GRAIN",
@@ -14334,7 +14334,7 @@
       "timestamp": "2026-12-28T23:59:59Z",
       "epoch": 1798502399,
       "category": "lp_fee",
-      "net_dec": 1.299173,
+      "net_dec": 1.299171,
       "description": "Estimeret LP-fee GRAIN (2026-12-28)",
       "resource": "GRAIN",
       "pool_symbol": "GRAIN",
@@ -14760,58 +14760,58 @@
       "timestamp": "2026-12-29T06:02:12Z",
       "epoch": 1798524132,
       "category": "swap",
-      "net_dec": -10.404316,
+      "net_dec": -23.675702,
       "description": "Swap IBAR → IRON",
       "from_symbol": "IBAR",
       "to_symbol": "IRON",
       "in_amount": 83.734,
       "out_amount": 3200.0,
       "out_dec_leg": 479.152,
-      "value_out_dec": 483.564316,
-      "value_in_dec": 473.16,
+      "value_out_dec": 479.152,
+      "value_in_dec": 455.476298,
       "tx_id": "112939877:21dbddbf83d9401519b01d503573505db914e736:0"
     },
     {
       "timestamp": "2026-12-29T06:02:24Z",
       "epoch": 1798524144,
       "category": "work_order_input",
-      "net_dec": -524.911875,
+      "net_dec": -505.294018,
       "description": "Work order #16014 IBAR: IRON",
       "resource": "IRON",
       "work_order_id": 16014,
       "item_symbol": "IBAR",
       "quantity": 3550.0,
-      "price_dec": 0.1478625
+      "price_dec": 0.1423363431
     },
     {
       "timestamp": "2026-12-29T06:02:24Z",
       "epoch": 1798524144,
       "category": "work_order_input",
-      "net_dec": -1289.786,
+      "net_dec": -1327.679825,
       "description": "Work order #16014 IBAR: KARNMIX",
       "resource": "KARNMIX",
       "work_order_id": 16014,
       "item_symbol": "IBAR",
       "quantity": 887.5,
-      "price_dec": 1.45328
+      "price_dec": 1.4959772673
     },
     {
       "timestamp": "2026-12-29T06:02:24Z",
       "epoch": 1798524144,
       "category": "work_order_input",
-      "net_dec": -6.035,
+      "net_dec": -6.015204,
       "description": "Work order #16014 IBAR: WOOD",
       "resource": "WOOD",
       "work_order_id": 16014,
       "item_symbol": "IBAR",
       "quantity": 355.0,
-      "price_dec": 0.017
+      "price_dec": 0.016944236
     },
     {
-      "timestamp": "2026-12-29T06:03:30.774159Z",
-      "epoch": 1798524210,
+      "timestamp": "2026-12-29T07:26:47.245544Z",
+      "epoch": 1798529207,
       "category": "lp_fee",
-      "net_dec": 0.107582,
+      "net_dec": 0.369134,
       "description": "Estimeret LP-fee GRAIN (2026-12-29)",
       "resource": "GRAIN",
       "pool_symbol": "GRAIN",
@@ -14819,10 +14819,10 @@
       "share_pct": 0.029895
     },
     {
-      "timestamp": "2026-12-29T06:03:30.774159Z",
-      "epoch": 1798524210,
+      "timestamp": "2026-12-29T07:26:47.245544Z",
+      "epoch": 1798529207,
       "category": "lp_fee",
-      "net_dec": 6.381233,
+      "net_dec": 6.465063,
       "description": "Estimeret LP-fee VOUCHER (2026-12-29)",
       "resource": "VOUCHER",
       "pool_symbol": "VOUCHER",

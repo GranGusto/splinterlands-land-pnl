@@ -68,3 +68,4 @@ timestamp,trade_type,from_symbol,to_symbol,resource_symbol,in_amount,out_amount,
 2026-12-28T05:45:09Z,dec_to_resource,,,IRON,,,201.77,,,201.77,193.023235,-8.746765
 2026-12-28T05:45:30Z,dec_to_resource,,,IRON,,,310.423,,,310.423,296.958823,-13.464177
 2026-12-28T06:12:57Z,dec_to_resource,,,ESSENCE,,,2298.964,,,2298.964,2265.070711,-33.893289
+2026-12-29T06:02:12Z,swap,IBAR,IRON,,83.734,3200.0,,,479.152,483.564316,473.16,-10.404316

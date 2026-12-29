@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-29T12:18:29Z",
+  "generated_at": "2026-12-29T12:42:00Z",
   "window_start": "2026-12-01T00:00:00Z",
-  "window_end": "2026-12-29T12:18:29Z",
-  "swap_count": 29424,
+  "window_end": "2026-12-29T12:42:00Z",
+  "swap_count": 29464,
   "liquidity_event_count": 1,
   "pool_count": 39,
   "sources": [
@@ -19,7 +19,7 @@
     "AURA": {
       "symbol": "AURA",
       "latest_price": 0.34924,
-      "latest_timestamp": "2026-12-29T12:18:10Z",
+      "latest_timestamp": "2026-12-29T12:41:55Z",
       "first_trade": "2026-12-15T20:17:42Z",
       "last_trade": "2026-12-29T12:00:00Z",
       "trade_count": 320,
@@ -1408,7 +1408,7 @@
     "BASALT": {
       "symbol": "BASALT",
       "latest_price": 10.243,
-      "latest_timestamp": "2026-12-29T12:18:10Z",
+      "latest_timestamp": "2026-12-29T12:41:55Z",
       "first_trade": "2026-12-15T21:16:30Z",
       "last_trade": "2026-12-29T02:25:36Z",
       "trade_count": 111,
@@ -1914,12 +1914,12 @@
     },
     "BREAD": {
       "symbol": "BREAD",
-      "latest_price": 1.843,
-      "latest_timestamp": "2026-12-29T12:18:10Z",
+      "latest_price": 1.74692,
+      "latest_timestamp": "2026-12-29T12:41:55Z",
       "first_trade": "2026-12-15T19:54:18Z",
-      "last_trade": "2026-12-29T11:34:30Z",
-      "trade_count": 662,
-      "observations": 662,
+      "last_trade": "2026-12-29T12:35:27Z",
+      "trade_count": 665,
+      "observations": 665,
       "hour_points": 241,
       "points": [
         {
@@ -4085,18 +4085,18 @@
         {
           "t": 1798545600,
           "ts": "2026-12-29T12:00:00Z",
-          "p": 1.843,
-          "n": 1,
-          "lo": 1.843,
-          "hi": 1.843,
-          "last": 1.843
+          "p": 1.722455462,
+          "n": 4,
+          "lo": 1.6617671645,
+          "hi": 1.74692,
+          "last": 1.74692
         }
       ]
     },
     "CBAR": {
       "symbol": "CBAR",
       "latest_price": 21.75532,
-      "latest_timestamp": "2026-12-29T12:18:10Z",
+      "latest_timestamp": "2026-12-29T12:41:55Z",
       "first_trade": "2026-12-15T19:34:33Z",
       "last_trade": "2026-12-29T09:12:57Z",
       "trade_count": 81,
@@ -4585,7 +4585,7 @@
     "COPPER": {
       "symbol": "COPPER",
       "latest_price": 0.615,
-      "latest_timestamp": "2026-12-29T12:18:10Z",
+      "latest_timestamp": "2026-12-29T12:41:55Z",
       "first_trade": "2026-12-15T20:18:33Z",
       "last_trade": "2026-12-29T12:02:18Z",
       "trade_count": 532,
@@ -6856,7 +6856,7 @@
     "DREIDAK": {
       "symbol": "DREIDAK",
       "latest_price": 1.31378,
-      "latest_timestamp": "2026-12-29T12:18:10Z",
+      "latest_timestamp": "2026-12-29T12:41:55Z",
       "first_trade": "2026-12-15T21:45:27Z",
       "last_trade": "2026-12-29T11:30:06Z",
       "trade_count": 531,
@@ -8523,12 +8523,12 @@
     },
     "ESSENCE": {
       "symbol": "ESSENCE",
-      "latest_price": 2.14,
-      "latest_timestamp": "2026-12-29T12:18:10Z",
+      "latest_price": 2.18542,
+      "latest_timestamp": "2026-12-29T12:41:55Z",
       "first_trade": "2026-12-15T19:34:48Z",
-      "last_trade": "2026-12-29T11:54:51Z",
-      "trade_count": 2175,
-      "observations": 2175,
+      "last_trade": "2026-12-29T12:27:21Z",
+      "trade_count": 2177,
+      "observations": 2177,
       "hour_points": 318,
       "points": [
         {
@@ -11387,22 +11387,22 @@
         {
           "t": 1798545600,
           "ts": "2026-12-29T12:00:00Z",
-          "p": 2.14,
-          "n": 1,
-          "lo": 2.14,
-          "hi": 2.14,
-          "last": 2.14
+          "p": 2.18542,
+          "n": 3,
+          "lo": 2.1332761598,
+          "hi": 2.2787694,
+          "last": 2.18542
         }
       ]
     },
     "FROXMASH": {
       "symbol": "FROXMASH",
-      "latest_price": 1.39009,
-      "latest_timestamp": "2026-12-29T12:18:10Z",
+      "latest_price": 1.382,
+      "latest_timestamp": "2026-12-29T12:41:55Z",
       "first_trade": "2026-12-15T21:35:39Z",
-      "last_trade": "2026-12-29T11:19:15Z",
-      "trade_count": 674,
-      "observations": 674,
+      "last_trade": "2026-12-29T12:20:27Z",
+      "trade_count": 675,
+      "observations": 675,
       "hour_points": 229,
       "points": [
         {
@@ -13460,22 +13460,22 @@
         {
           "t": 1798545600,
           "ts": "2026-12-29T12:00:00Z",
-          "p": 1.39009,
-          "n": 1,
-          "lo": 1.39009,
-          "hi": 1.39009,
-          "last": 1.39009
+          "p": 1.3495006693,
+          "n": 2,
+          "lo": 1.3170013387,
+          "hi": 1.382,
+          "last": 1.382
         }
       ]
     },
     "GRAIN": {
       "symbol": "GRAIN",
-      "latest_price": 0.00749,
-      "latest_timestamp": "2026-12-29T12:18:10Z",
+      "latest_price": 0.0075,
+      "latest_timestamp": "2026-12-29T12:41:55Z",
       "first_trade": "2026-12-01T01:08:33Z",
-      "last_trade": "2026-12-29T12:16:48Z",
-      "trade_count": 6131,
-      "observations": 6131,
+      "last_trade": "2026-12-29T12:41:06Z",
+      "trade_count": 6139,
+      "observations": 6139,
       "hour_points": 656,
       "points": [
         {
@@ -19376,18 +19376,18 @@
         {
           "t": 1798545600,
           "ts": "2026-12-29T12:00:00Z",
-          "p": 0.0076920622,
-          "n": 9,
+          "p": 0.0076922015,
+          "n": 17,
           "lo": 0.0071247591,
-          "hi": 0.0078944,
-          "last": 0.00749
+          "hi": 0.0078964446,
+          "last": 0.0075
         }
       ]
     },
     "GRANITE": {
       "symbol": "GRANITE",
       "latest_price": 9.89449,
-      "latest_timestamp": "2026-12-29T12:18:10Z",
+      "latest_timestamp": "2026-12-29T12:41:55Z",
       "first_trade": "2026-12-15T19:36:12Z",
       "last_trade": "2026-12-29T12:13:18Z",
       "trade_count": 152,
@@ -20019,12 +20019,12 @@
     },
     "HELIO": {
       "symbol": "HELIO",
-      "latest_price": 0.259,
-      "latest_timestamp": "2026-12-29T12:18:10Z",
+      "latest_price": 0.26781,
+      "latest_timestamp": "2026-12-29T12:41:55Z",
       "first_trade": "2026-12-15T21:46:06Z",
-      "last_trade": "2026-12-29T11:37:03Z",
-      "trade_count": 669,
-      "observations": 669,
+      "last_trade": "2026-12-29T12:39:45Z",
+      "trade_count": 671,
+      "observations": 671,
       "hour_points": 246,
       "points": [
         {
@@ -22235,18 +22235,18 @@
         {
           "t": 1798545600,
           "ts": "2026-12-29T12:00:00Z",
-          "p": 0.259,
-          "n": 1,
-          "lo": 0.259,
-          "hi": 0.259,
-          "last": 0.259
+          "p": 0.26781,
+          "n": 3,
+          "lo": 0.2522654486,
+          "hi": 0.2768762,
+          "last": 0.26781
         }
       ]
     },
     "HEMATITE": {
       "symbol": "HEMATITE",
       "latest_price": 10.4921,
-      "latest_timestamp": "2026-12-29T12:18:10Z",
+      "latest_timestamp": "2026-12-29T12:41:55Z",
       "first_trade": "2026-12-15T21:19:00Z",
       "last_trade": "2026-12-29T06:48:03Z",
       "trade_count": 133,
@@ -22896,12 +22896,12 @@
     },
     "IBAR": {
       "symbol": "IBAR",
-      "latest_price": 6.65764,
-      "latest_timestamp": "2026-12-29T12:18:10Z",
+      "latest_price": 6.4017,
+      "latest_timestamp": "2026-12-29T12:41:55Z",
       "first_trade": "2026-12-15T19:37:51Z",
-      "last_trade": "2026-12-29T11:41:54Z",
-      "trade_count": 334,
-      "observations": 334,
+      "last_trade": "2026-12-29T12:18:36Z",
+      "trade_count": 335,
+      "observations": 335,
       "hour_points": 139,
       "points": [
         {
@@ -24149,18 +24149,18 @@
         {
           "t": 1798545600,
           "ts": "2026-12-29T12:00:00Z",
-          "p": 6.65764,
-          "n": 1,
-          "lo": 6.65764,
-          "hi": 6.65764,
-          "last": 6.65764
+          "p": 6.3026313051,
+          "n": 2,
+          "lo": 6.2035626102,
+          "hi": 6.4017,
+          "last": 6.4017
         }
       ]
     },
     "IRON": {
       "symbol": "IRON",
       "latest_price": 0.146,
-      "latest_timestamp": "2026-12-29T12:18:10Z",
+      "latest_timestamp": "2026-12-29T12:41:55Z",
       "first_trade": "2026-12-01T00:11:00Z",
       "last_trade": "2026-12-29T11:42:15Z",
       "trade_count": 2265,
@@ -29427,12 +29427,12 @@
     },
     "KARNMIX": {
       "symbol": "KARNMIX",
-      "latest_price": 1.41615,
-      "latest_timestamp": "2026-12-29T12:18:10Z",
+      "latest_price": 1.41421,
+      "latest_timestamp": "2026-12-29T12:41:55Z",
       "first_trade": "2026-12-15T21:49:48Z",
-      "last_trade": "2026-12-29T12:16:54Z",
-      "trade_count": 712,
-      "observations": 712,
+      "last_trade": "2026-12-29T12:36:03Z",
+      "trade_count": 714,
+      "observations": 714,
       "hour_points": 244,
       "points": [
         {
@@ -31625,22 +31625,22 @@
         {
           "t": 1798545600,
           "ts": "2026-12-29T12:00:00Z",
-          "p": 1.4081133924,
-          "n": 5,
-          "lo": 1.3853255814,
-          "hi": 1.41615,
-          "last": 1.41615
+          "p": 1.3962689076,
+          "n": 7,
+          "lo": 1.3443276011,
+          "hi": 1.41421,
+          "last": 1.41421
         }
       ]
     },
     "LATHEMEAL": {
       "symbol": "LATHEMEAL",
-      "latest_price": 1.58411,
-      "latest_timestamp": "2026-12-29T12:18:10Z",
+      "latest_price": 1.57769,
+      "latest_timestamp": "2026-12-29T12:41:55Z",
       "first_trade": "2026-12-15T19:38:18Z",
-      "last_trade": "2026-12-29T11:29:18Z",
-      "trade_count": 449,
-      "observations": 449,
+      "last_trade": "2026-12-29T12:36:24Z",
+      "trade_count": 451,
+      "observations": 451,
       "hour_points": 188,
       "points": [
         {
@@ -33329,18 +33329,18 @@
         {
           "t": 1798545600,
           "ts": "2026-12-29T12:00:00Z",
-          "p": 1.58411,
-          "n": 1,
-          "lo": 1.58411,
-          "hi": 1.58411,
-          "last": 1.58411
+          "p": 1.5019555556,
+          "n": 3,
+          "lo": 1.498654105,
+          "hi": 1.57769,
+          "last": 1.57769
         }
       ]
     },
     "LIMESTONE": {
       "symbol": "LIMESTONE",
       "latest_price": 9.65979,
-      "latest_timestamp": "2026-12-29T12:18:10Z",
+      "latest_timestamp": "2026-12-29T12:41:55Z",
       "first_trade": "2026-12-15T21:37:00Z",
       "last_trade": "2026-12-29T10:35:57Z",
       "trade_count": 199,
@@ -34198,7 +34198,7 @@
     "OBSIDIAN": {
       "symbol": "OBSIDIAN",
       "latest_price": 8.66563,
-      "latest_timestamp": "2026-12-29T12:18:10Z",
+      "latest_timestamp": "2026-12-29T12:41:55Z",
       "first_trade": "2026-12-15T21:37:42Z",
       "last_trade": "2026-12-29T10:36:30Z",
       "trade_count": 102,
@@ -34722,12 +34722,12 @@
     },
     "PIE": {
       "symbol": "PIE",
-      "latest_price": 1.19226,
-      "latest_timestamp": "2026-12-29T12:18:10Z",
+      "latest_price": 1.19428,
+      "latest_timestamp": "2026-12-29T12:41:55Z",
       "first_trade": "2026-12-15T21:44:48Z",
-      "last_trade": "2026-12-29T11:30:21Z",
-      "trade_count": 703,
-      "observations": 703,
+      "last_trade": "2026-12-29T12:39:57Z",
+      "trade_count": 705,
+      "observations": 705,
       "hour_points": 216,
       "points": [
         {
@@ -36668,18 +36668,18 @@
         {
           "t": 1798545600,
           "ts": "2026-12-29T12:00:00Z",
-          "p": 1.19226,
-          "n": 1,
-          "lo": 1.19226,
-          "hi": 1.19226,
-          "last": 1.19226
+          "p": 1.19428,
+          "n": 3,
+          "lo": 1.0962202729,
+          "hi": 1.214634,
+          "last": 1.19428
         }
       ]
     },
     "PLANK": {
       "symbol": "PLANK",
       "latest_price": 7.74999,
-      "latest_timestamp": "2026-12-29T12:18:10Z",
+      "latest_timestamp": "2026-12-29T12:41:55Z",
       "first_trade": "2026-12-15T21:10:42Z",
       "last_trade": "2026-12-29T12:16:54Z",
       "trade_count": 452,
@@ -38329,7 +38329,7 @@
     "QUARTZ": {
       "symbol": "QUARTZ",
       "latest_price": 9.63283,
-      "latest_timestamp": "2026-12-29T12:18:10Z",
+      "latest_timestamp": "2026-12-29T12:41:55Z",
       "first_trade": "2026-12-15T21:13:15Z",
       "last_trade": "2026-12-29T10:37:30Z",
       "trade_count": 129,
@@ -38953,7 +38953,7 @@
     "RBAR": {
       "symbol": "RBAR",
       "latest_price": 112.279,
-      "latest_timestamp": "2026-12-29T12:18:10Z",
+      "latest_timestamp": "2026-12-29T12:41:55Z",
       "first_trade": "2026-12-15T19:39:33Z",
       "last_trade": "2026-12-27T09:31:15Z",
       "trade_count": 13,
@@ -39064,7 +39064,7 @@
     "RHODIUM": {
       "symbol": "RHODIUM",
       "latest_price": 1.189,
-      "latest_timestamp": "2026-12-29T12:18:10Z",
+      "latest_timestamp": "2026-12-29T12:41:55Z",
       "first_trade": "2026-12-15T19:39:09Z",
       "last_trade": "2026-12-29T11:35:09Z",
       "trade_count": 420,
@@ -41137,7 +41137,7 @@
     "SANDSTONE": {
       "symbol": "SANDSTONE",
       "latest_price": 9.46178,
-      "latest_timestamp": "2026-12-29T12:18:10Z",
+      "latest_timestamp": "2026-12-29T12:41:55Z",
       "first_trade": "2026-12-15T21:42:15Z",
       "last_trade": "2026-12-29T10:37:57Z",
       "trade_count": 127,
@@ -41742,12 +41742,12 @@
     },
     "SEED": {
       "symbol": "SEED",
-      "latest_price": 0.32899,
-      "latest_timestamp": "2026-12-29T12:18:10Z",
+      "latest_price": 0.34487,
+      "latest_timestamp": "2026-12-29T12:41:55Z",
       "first_trade": "2026-12-15T20:49:15Z",
-      "last_trade": "2026-12-29T12:12:12Z",
-      "trade_count": 1416,
-      "observations": 1416,
+      "last_trade": "2026-12-29T12:38:45Z",
+      "trade_count": 1417,
+      "observations": 1417,
       "hour_points": 297,
       "points": [
         {
@@ -44417,22 +44417,22 @@
         {
           "t": 1798545600,
           "ts": "2026-12-29T12:00:00Z",
-          "p": 0.3364318333,
-          "n": 2,
-          "lo": 0.32899,
-          "hi": 0.3438736667,
-          "last": 0.32899
+          "p": 0.34487,
+          "n": 3,
+          "lo": 0.3438736667,
+          "hi": 0.3544649,
+          "last": 0.34487
         }
       ]
     },
     "SOUL": {
       "symbol": "SOUL",
-      "latest_price": 0.26214,
-      "latest_timestamp": "2026-12-29T12:18:10Z",
+      "latest_price": 0.27336,
+      "latest_timestamp": "2026-12-29T12:41:55Z",
       "first_trade": "2026-12-15T19:35:51Z",
-      "last_trade": "2026-12-29T11:57:15Z",
-      "trade_count": 1038,
-      "observations": 1038,
+      "last_trade": "2026-12-29T12:39:00Z",
+      "trade_count": 1041,
+      "observations": 1041,
       "hour_points": 282,
       "points": [
         {
@@ -46967,22 +46967,22 @@
         {
           "t": 1798545600,
           "ts": "2026-12-29T12:00:00Z",
-          "p": 0.26214,
-          "n": 1,
-          "lo": 0.26214,
-          "hi": 0.26214,
-          "last": 0.26214
+          "p": 0.2755415484,
+          "n": 4,
+          "lo": 0.2588913765,
+          "hi": 0.283515,
+          "last": 0.27336
         }
       ]
     },
     "SPARKSTONE": {
       "symbol": "SPARKSTONE",
-      "latest_price": 0.25813,
-      "latest_timestamp": "2026-12-29T12:18:10Z",
+      "latest_price": 0.26805,
+      "latest_timestamp": "2026-12-29T12:41:55Z",
       "first_trade": "2026-12-15T21:40:33Z",
-      "last_trade": "2026-12-29T12:17:30Z",
-      "trade_count": 1059,
-      "observations": 1059,
+      "last_trade": "2026-12-29T12:39:30Z",
+      "trade_count": 1060,
+      "observations": 1060,
       "hour_points": 282,
       "points": [
         {
@@ -49517,22 +49517,22 @@
         {
           "t": 1798545600,
           "ts": "2026-12-29T12:00:00Z",
-          "p": 0.2578965736,
-          "n": 3,
+          "p": 0.2629732868,
+          "n": 4,
           "lo": 0.2452425702,
-          "hi": 0.25813,
-          "last": 0.25813
+          "hi": 0.2768257,
+          "last": 0.26805
         }
       ]
     },
     "SPS": {
       "symbol": "SPS",
-      "latest_price": 6.89798,
-      "latest_timestamp": "2026-12-29T12:18:10Z",
+      "latest_price": 6.89801,
+      "latest_timestamp": "2026-12-29T12:41:55Z",
       "first_trade": "2026-12-01T00:06:00Z",
-      "last_trade": "2026-12-29T11:54:27Z",
-      "trade_count": 2977,
-      "observations": 2977,
+      "last_trade": "2026-12-29T12:41:30Z",
+      "trade_count": 2981,
+      "observations": 2981,
       "hour_points": 658,
       "points": [
         {
@@ -55451,22 +55451,22 @@
         {
           "t": 1798545600,
           "ts": "2026-12-29T12:00:00Z",
-          "p": 6.89798,
-          "n": 1,
-          "lo": 6.89798,
-          "hi": 6.89798,
-          "last": 6.89798
+          "p": 6.9299631385,
+          "n": 5,
+          "lo": 6.8635294118,
+          "hi": 6.9326542162,
+          "last": 6.89801
         }
       ]
     },
     "STEW": {
       "symbol": "STEW",
-      "latest_price": 1.30215,
-      "latest_timestamp": "2026-12-29T12:18:10Z",
+      "latest_price": 1.26344,
+      "latest_timestamp": "2026-12-29T12:41:55Z",
       "first_trade": "2026-12-15T20:17:21Z",
-      "last_trade": "2026-12-29T11:51:30Z",
-      "trade_count": 487,
-      "observations": 487,
+      "last_trade": "2026-12-29T12:30:03Z",
+      "trade_count": 489,
+      "observations": 489,
       "hour_points": 201,
       "points": [
         {
@@ -57272,22 +57272,22 @@
         {
           "t": 1798545600,
           "ts": "2026-12-29T12:00:00Z",
-          "p": 1.30215,
-          "n": 1,
-          "lo": 1.30215,
-          "hi": 1.30215,
-          "last": 1.30215
+          "p": 1.222554669,
+          "n": 3,
+          "lo": 1.2041146094,
+          "hi": 1.26344,
+          "last": 1.26344
         }
       ]
     },
     "STONE": {
       "symbol": "STONE",
       "latest_price": 0.05415,
-      "latest_timestamp": "2026-12-29T12:18:10Z",
+      "latest_timestamp": "2026-12-29T12:41:55Z",
       "first_trade": "2026-12-01T00:11:00Z",
-      "last_trade": "2026-12-29T11:59:18Z",
-      "trade_count": 2577,
-      "observations": 2577,
+      "last_trade": "2026-12-29T12:35:39Z",
+      "trade_count": 2582,
+      "observations": 2582,
       "hour_points": 597,
       "points": [
         {
@@ -62657,22 +62657,22 @@
         {
           "t": 1798545600,
           "ts": "2026-12-29T12:00:00Z",
-          "p": 0.05415,
-          "n": 1,
-          "lo": 0.05415,
-          "hi": 0.05415,
+          "p": 0.0534755721,
+          "n": 6,
+          "lo": 0.0514511247,
+          "hi": 0.0555487769,
           "last": 0.05415
         }
       ]
     },
     "STORM": {
       "symbol": "STORM",
-      "latest_price": 0.25762,
-      "latest_timestamp": "2026-12-29T12:18:10Z",
+      "latest_price": 0.26395,
+      "latest_timestamp": "2026-12-29T12:41:55Z",
       "first_trade": "2026-12-15T19:53:54Z",
-      "last_trade": "2026-12-29T11:39:00Z",
-      "trade_count": 910,
-      "observations": 910,
+      "last_trade": "2026-12-29T12:38:21Z",
+      "trade_count": 911,
+      "observations": 911,
       "hour_points": 259,
       "points": [
         {
@@ -65000,22 +65000,22 @@
         {
           "t": 1798545600,
           "ts": "2026-12-29T12:00:00Z",
-          "p": 0.25762,
-          "n": 1,
-          "lo": 0.25762,
-          "hi": 0.25762,
-          "last": 0.25762
+          "p": 0.26920315,
+          "n": 2,
+          "lo": 0.26395,
+          "hi": 0.2744563,
+          "last": 0.26395
         }
       ]
     },
     "TBAR": {
       "symbol": "TBAR",
-      "latest_price": 11.72081,
-      "latest_timestamp": "2026-12-29T12:18:10Z",
+      "latest_price": 11.56897,
+      "latest_timestamp": "2026-12-29T12:41:55Z",
       "first_trade": "2026-12-15T20:39:24Z",
-      "last_trade": "2026-12-29T10:38:33Z",
-      "trade_count": 224,
-      "observations": 224,
+      "last_trade": "2026-12-29T12:18:24Z",
+      "trade_count": 225,
+      "observations": 225,
       "hour_points": 113,
       "points": [
         {
@@ -66029,18 +66029,18 @@
         {
           "t": 1798545600,
           "ts": "2026-12-29T12:00:00Z",
-          "p": 11.72081,
-          "n": 1,
-          "lo": 11.72081,
-          "hi": 11.72081,
-          "last": 11.72081
+          "p": 11.3161640123,
+          "n": 2,
+          "lo": 11.0633580247,
+          "hi": 11.56897,
+          "last": 11.56897
         }
       ]
     },
     "TIN": {
       "symbol": "TIN",
       "latest_price": 0.357,
-      "latest_timestamp": "2026-12-29T12:18:10Z",
+      "latest_timestamp": "2026-12-29T12:41:55Z",
       "first_trade": "2026-12-15T22:05:12Z",
       "last_trade": "2026-12-29T11:35:48Z",
       "trade_count": 570,
@@ -68328,12 +68328,12 @@
     },
     "TRIFOIL": {
       "symbol": "TRIFOIL",
-      "latest_price": 1.64797,
-      "latest_timestamp": "2026-12-29T12:18:10Z",
+      "latest_price": 1.6334,
+      "latest_timestamp": "2026-12-29T12:41:55Z",
       "first_trade": "2026-12-15T19:36:30Z",
-      "last_trade": "2026-12-29T09:21:45Z",
-      "trade_count": 466,
-      "observations": 466,
+      "last_trade": "2026-12-29T12:34:57Z",
+      "trade_count": 467,
+      "observations": 467,
       "hour_points": 216,
       "points": [
         {
@@ -70274,18 +70274,18 @@
         {
           "t": 1798545600,
           "ts": "2026-12-29T12:00:00Z",
-          "p": 1.64797,
-          "n": 1,
-          "lo": 1.64797,
-          "hi": 1.64797,
-          "last": 1.64797
+          "p": 1.5960643095,
+          "n": 2,
+          "lo": 1.5587286189,
+          "hi": 1.6334,
+          "last": 1.6334
         }
       ]
     },
     "VANADIUM": {
       "symbol": "VANADIUM",
       "latest_price": 3.588,
-      "latest_timestamp": "2026-12-29T12:18:10Z",
+      "latest_timestamp": "2026-12-29T12:41:55Z",
       "first_trade": "2026-12-15T19:35:30Z",
       "last_trade": "2026-12-29T11:36:12Z",
       "trade_count": 437,
@@ -72493,7 +72493,7 @@
     "VBAR": {
       "symbol": "VBAR",
       "latest_price": 256.926,
-      "latest_timestamp": "2026-12-29T12:18:10Z",
+      "latest_timestamp": "2026-12-29T12:41:55Z",
       "first_trade": "2026-12-15T19:35:15Z",
       "last_trade": "2026-12-28T16:07:03Z",
       "trade_count": 16,
@@ -72603,12 +72603,12 @@
     },
     "VIRTULIUM": {
       "symbol": "VIRTULIUM",
-      "latest_price": 0.28747,
-      "latest_timestamp": "2026-12-29T12:18:10Z",
+      "latest_price": 0.29641,
+      "latest_timestamp": "2026-12-29T12:41:55Z",
       "first_trade": "2026-12-15T19:36:54Z",
-      "last_trade": "2026-12-29T11:18:51Z",
-      "trade_count": 755,
-      "observations": 755,
+      "last_trade": "2026-12-29T12:39:15Z",
+      "trade_count": 756,
+      "observations": 756,
       "hour_points": 250,
       "points": [
         {
@@ -74855,22 +74855,22 @@
         {
           "t": 1798545600,
           "ts": "2026-12-29T12:00:00Z",
-          "p": 0.28747,
-          "n": 1,
-          "lo": 0.28747,
-          "hi": 0.28747,
-          "last": 0.28747
+          "p": 0.30181265,
+          "n": 2,
+          "lo": 0.29641,
+          "hi": 0.3072153,
+          "last": 0.29641
         }
       ]
     },
     "VOUCHER": {
       "symbol": "VOUCHER",
-      "latest_price": 22.99666,
-      "latest_timestamp": "2026-12-29T12:18:10Z",
+      "latest_price": 22.99652,
+      "latest_timestamp": "2026-12-29T12:41:55Z",
       "first_trade": "2026-12-01T00:03:57Z",
-      "last_trade": "2026-12-29T12:09:30Z",
-      "trade_count": 1397,
-      "observations": 1397,
+      "last_trade": "2026-12-29T12:33:39Z",
+      "trade_count": 1398,
+      "observations": 1398,
       "hour_points": 570,
       "points": [
         {
@@ -79997,22 +79997,22 @@
         {
           "t": 1798545600,
           "ts": "2026-12-29T12:00:00Z",
-          "p": 21.8470104028,
-          "n": 2,
-          "lo": 20.6973608056,
-          "hi": 22.99666,
-          "last": 22.99666
+          "p": 20.6973608056,
+          "n": 3,
+          "lo": 20.6969441162,
+          "hi": 22.99652,
+          "last": 22.99652
         }
       ]
     },
     "WOOD": {
       "symbol": "WOOD",
-      "latest_price": 0.01737,
-      "latest_timestamp": "2026-12-29T12:18:10Z",
+      "latest_price": 0.017,
+      "latest_timestamp": "2026-12-29T12:41:55Z",
       "first_trade": "2026-12-01T01:44:00Z",
-      "last_trade": "2026-12-29T12:11:21Z",
-      "trade_count": 3477,
-      "observations": 3477,
+      "last_trade": "2026-12-29T12:26:12Z",
+      "trade_count": 3478,
+      "observations": 3478,
       "hour_points": 631,
       "points": [
         {
@@ -85688,11 +85688,11 @@
         {
           "t": 1798545600,
           "ts": "2026-12-29T12:00:00Z",
-          "p": 0.0169411682,
-          "n": 7,
-          "lo": 0.0169410997,
-          "hi": 0.01737,
-          "last": 0.01737
+          "p": 0.0169411624,
+          "n": 8,
+          "lo": 0.0169409985,
+          "hi": 0.017,
+          "last": 0.017
         }
       ]
     }

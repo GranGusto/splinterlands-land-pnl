@@ -588,10 +588,27 @@ def main() -> int:
         except (TypeError, ValueError):
             continue
 
+    # When did Punger first add liquidity to each pool? (time-weight fee income)
+    lp_entry_ts: dict[str, float] = {}
+    for o in raw.get("account_ops") or []:
+        jj = o.get("json") or {}
+        if jj.get("op") == "add_liquidity":
+            sy = str(jj.get("resource_symbol") or "").upper()
+            if not sy:
+                continue
+            try:
+                ts_ = parse_ts(o.get("timestamp")).timestamp()
+            except Exception:
+                continue
+            if sy not in lp_entry_ts or ts_ < lp_entry_ts[sy]:
+                lp_entry_ts[sy] = ts_
+
     lp_positions = []
     lp_fee_income_dec = 0.0
     lp_fee_daily_rows = []
     for pos in raw.get("lp_positions") or []:
+        if str(pos.get("token") or "").startswith("VESTING"):
+            continue  # vesting mirror row of the same DEC-<pool> shares
         sym = str(pos.get("pool_symbol") or "").upper()
         shares = float(pos.get("balance") or 0.0)
         pool = pool_by_symbol.get(sym)
@@ -604,11 +621,15 @@ def main() -> int:
         res_price = float(pool.get("resource_price") or 0.0)
         pool_value = dec_qty + res_qty * res_price
         position_value = share_frac * pool_value
-        fee_income = pool_lp_fees.get(sym, 0.0) * share_frac
-        lp_fee_income_dec += fee_income
+        active_from = max(period_start.timestamp(), lp_entry_ts.get(sym, period_start.timestamp()))
+        fee_income = 0.0
         for day in sorted(pool_lp_fees_by_day.get(sym, {})):
-            day_fee = pool_lp_fees_by_day[sym][day] * share_frac
-            day_vol = pool_fee_volume_by_day[sym].get(day, 0.0)
+            day_start_ts = datetime.strptime(day, "%Y-%m-%d").replace(tzinfo=timezone.utc).timestamp()
+            active_sec = max(0.0, min(day_start_ts + 86400.0, period_end.timestamp()) - max(day_start_ts, active_from))
+            day_frac = active_sec / 86400.0
+            day_fee = pool_lp_fees_by_day[sym][day] * share_frac * day_frac
+            fee_income += day_fee
+            day_vol = pool_fee_volume_by_day[sym].get(day, 0.0) * day_frac
             day_end = datetime.strptime(day, "%Y-%m-%d").replace(
                 hour=23, minute=59, second=59, tzinfo=timezone.utc
             )
@@ -624,6 +645,7 @@ def main() -> int:
                         f"Estimeret LP-fee {sym} ({day})",
                         resource=sym, pool_symbol=sym, day=day,
                         share_pct=round(share_frac * 100.0, 6))
+        lp_fee_income_dec += fee_income
         lp_positions.append({
             "token": pos.get("token") or f"DEC-{sym}",
             "pool_symbol": sym,
@@ -638,7 +660,8 @@ def main() -> int:
             "pool_lp_fee_volume_dec": round(pool_lp_fees.get(sym, 0.0), 2),
             "deposits_in_period": 0,
             "withdrawals_in_period": 0,
-            "note": "Ingen add/remove liquidity-ops fundet for punger i perioden; share antages uændret.",
+            "active_from": iso(active_from),
+            "note": "Fee-indtægt er tidsvægtet fra første add_liquidity-op (share antages konstant derefter).",
         })
 
     # ------------------------------------------------------------------

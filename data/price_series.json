@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-30T06:07:50Z",
+  "generated_at": "2026-12-30T06:09:00Z",
   "window_start": "2026-12-01T00:00:00Z",
-  "window_end": "2026-12-30T06:07:50Z",
-  "swap_count": 30709,
+  "window_end": "2026-12-30T06:09:00Z",
+  "swap_count": 30710,
   "liquidity_event_count": 1,
   "pool_count": 39,
   "sources": [
@@ -19,7 +19,7 @@
     "AURA": {
       "symbol": "AURA",
       "latest_price": 0.33552,
-      "latest_timestamp": "2026-12-30T06:07:25Z",
+      "latest_timestamp": "2026-12-30T06:08:58Z",
       "first_trade": "2026-12-15T20:17:42Z",
       "last_trade": "2026-12-30T05:21:33Z",
       "trade_count": 351,
@@ -1507,7 +1507,7 @@
     "BASALT": {
       "symbol": "BASALT",
       "latest_price": 9.77715,
-      "latest_timestamp": "2026-12-30T06:07:25Z",
+      "latest_timestamp": "2026-12-30T06:08:58Z",
       "first_trade": "2026-12-15T21:16:30Z",
       "last_trade": "2026-12-30T05:38:09Z",
       "trade_count": 121,
@@ -2059,7 +2059,7 @@
     "BREAD": {
       "symbol": "BREAD",
       "latest_price": 1.653,
-      "latest_timestamp": "2026-12-30T06:07:25Z",
+      "latest_timestamp": "2026-12-30T06:08:58Z",
       "first_trade": "2026-12-15T19:54:18Z",
       "last_trade": "2026-12-30T05:34:54Z",
       "trade_count": 705,
@@ -4384,7 +4384,7 @@
     "CBAR": {
       "symbol": "CBAR",
       "latest_price": 28.07699,
-      "latest_timestamp": "2026-12-30T06:07:25Z",
+      "latest_timestamp": "2026-12-30T06:08:58Z",
       "first_trade": "2026-12-15T19:34:33Z",
       "last_trade": "2026-12-30T05:42:33Z",
       "trade_count": 100,
@@ -4972,7 +4972,7 @@
     "COPPER": {
       "symbol": "COPPER",
       "latest_price": 0.63108,
-      "latest_timestamp": "2026-12-30T06:07:25Z",
+      "latest_timestamp": "2026-12-30T06:08:58Z",
       "first_trade": "2026-12-15T20:18:33Z",
       "last_trade": "2026-12-30T05:37:30Z",
       "trade_count": 558,
@@ -7369,7 +7369,7 @@
     "DREIDAK": {
       "symbol": "DREIDAK",
       "latest_price": 1.51358,
-      "latest_timestamp": "2026-12-30T06:07:25Z",
+      "latest_timestamp": "2026-12-30T06:08:58Z",
       "first_trade": "2026-12-15T21:45:27Z",
       "last_trade": "2026-12-30T05:22:00Z",
       "trade_count": 584,
@@ -9154,7 +9154,7 @@
     "ESSENCE": {
       "symbol": "ESSENCE",
       "latest_price": 2.34608,
-      "latest_timestamp": "2026-12-30T06:07:25Z",
+      "latest_timestamp": "2026-12-30T06:08:58Z",
       "first_trade": "2026-12-15T19:34:48Z",
       "last_trade": "2026-12-30T05:32:39Z",
       "trade_count": 2271,
@@ -12172,7 +12172,7 @@
     "FROXMASH": {
       "symbol": "FROXMASH",
       "latest_price": 1.40438,
-      "latest_timestamp": "2026-12-30T06:07:25Z",
+      "latest_timestamp": "2026-12-30T06:08:58Z",
       "first_trade": "2026-12-15T21:35:39Z",
       "last_trade": "2026-12-30T05:31:51Z",
       "trade_count": 754,
@@ -14389,11 +14389,11 @@
     "GRAIN": {
       "symbol": "GRAIN",
       "latest_price": 0.0074,
-      "latest_timestamp": "2026-12-30T06:07:25Z",
+      "latest_timestamp": "2026-12-30T06:08:58Z",
       "first_trade": "2026-12-01T01:08:33Z",
-      "last_trade": "2026-12-30T05:55:24Z",
-      "trade_count": 6350,
-      "observations": 6350,
+      "last_trade": "2026-12-30T06:08:51Z",
+      "trade_count": 6351,
+      "observations": 6351,
       "hour_points": 674,
       "points": [
         {
@@ -20456,10 +20456,10 @@
         {
           "t": 1798610400,
           "ts": "2026-12-30T06:00:00Z",
-          "p": 0.0074,
-          "n": 1,
+          "p": 0.0075958991,
+          "n": 2,
           "lo": 0.0074,
-          "hi": 0.0074,
+          "hi": 0.0077917983,
           "last": 0.0074
         }
       ]
@@ -20467,7 +20467,7 @@
     "GRANITE": {
       "symbol": "GRANITE",
       "latest_price": 15.78022,
-      "latest_timestamp": "2026-12-30T06:07:25Z",
+      "latest_timestamp": "2026-12-30T06:08:58Z",
       "first_trade": "2026-12-15T19:36:12Z",
       "last_trade": "2026-12-30T04:53:03Z",
       "trade_count": 196,
@@ -21172,7 +21172,7 @@
     "HELIO": {
       "symbol": "HELIO",
       "latest_price": 0.27013,
-      "latest_timestamp": "2026-12-30T06:07:25Z",
+      "latest_timestamp": "2026-12-30T06:08:58Z",
       "first_trade": "2026-12-15T21:46:06Z",
       "last_trade": "2026-12-30T05:34:57Z",
       "trade_count": 701,
@@ -23515,7 +23515,7 @@
     "HEMATITE": {
       "symbol": "HEMATITE",
       "latest_price": 9.875,
-      "latest_timestamp": "2026-12-30T06:07:25Z",
+      "latest_timestamp": "2026-12-30T06:08:58Z",
       "first_trade": "2026-12-15T21:19:00Z",
       "last_trade": "2026-12-30T05:05:30Z",
       "trade_count": 141,
@@ -24211,7 +24211,7 @@
     "IBAR": {
       "symbol": "IBAR",
       "latest_price": 7.3579,
-      "latest_timestamp": "2026-12-30T06:07:25Z",
+      "latest_timestamp": "2026-12-30T06:08:58Z",
       "first_trade": "2026-12-15T19:37:51Z",
       "last_trade": "2026-12-30T05:42:33Z",
       "trade_count": 361,
@@ -25555,7 +25555,7 @@
     "IRON": {
       "symbol": "IRON",
       "latest_price": 0.14349,
-      "latest_timestamp": "2026-12-30T06:07:25Z",
+      "latest_timestamp": "2026-12-30T06:08:58Z",
       "first_trade": "2026-12-01T00:11:00Z",
       "last_trade": "2026-12-30T05:33:18Z",
       "trade_count": 2307,
@@ -30958,7 +30958,7 @@
     "KARNMIX": {
       "symbol": "KARNMIX",
       "latest_price": 1.47643,
-      "latest_timestamp": "2026-12-30T06:07:25Z",
+      "latest_timestamp": "2026-12-30T06:08:58Z",
       "first_trade": "2026-12-15T21:49:48Z",
       "last_trade": "2026-12-30T05:41:45Z",
       "trade_count": 798,
@@ -33301,7 +33301,7 @@
     "LATHEMEAL": {
       "symbol": "LATHEMEAL",
       "latest_price": 1.511,
-      "latest_timestamp": "2026-12-30T06:07:25Z",
+      "latest_timestamp": "2026-12-30T06:08:58Z",
       "first_trade": "2026-12-15T19:38:18Z",
       "last_trade": "2026-12-30T04:56:36Z",
       "trade_count": 488,
@@ -35131,7 +35131,7 @@
     "LIMESTONE": {
       "symbol": "LIMESTONE",
       "latest_price": 9.71627,
-      "latest_timestamp": "2026-12-30T06:07:25Z",
+      "latest_timestamp": "2026-12-30T06:08:58Z",
       "first_trade": "2026-12-15T21:37:00Z",
       "last_trade": "2026-12-30T00:41:33Z",
       "trade_count": 220,
@@ -36043,7 +36043,7 @@
     "OBSIDIAN": {
       "symbol": "OBSIDIAN",
       "latest_price": 8.93052,
-      "latest_timestamp": "2026-12-30T06:07:25Z",
+      "latest_timestamp": "2026-12-30T06:08:58Z",
       "first_trade": "2026-12-15T21:37:42Z",
       "last_trade": "2026-12-30T05:39:51Z",
       "trade_count": 116,
@@ -36631,7 +36631,7 @@
     "PIE": {
       "symbol": "PIE",
       "latest_price": 1.53451,
-      "latest_timestamp": "2026-12-30T06:07:25Z",
+      "latest_timestamp": "2026-12-30T06:08:58Z",
       "first_trade": "2026-12-15T21:44:48Z",
       "last_trade": "2026-12-30T05:58:57Z",
       "trade_count": 765,
@@ -38722,7 +38722,7 @@
     "PLANK": {
       "symbol": "PLANK",
       "latest_price": 8.87692,
-      "latest_timestamp": "2026-12-30T06:07:25Z",
+      "latest_timestamp": "2026-12-30T06:08:58Z",
       "first_trade": "2026-12-15T21:10:42Z",
       "last_trade": "2026-12-30T05:31:06Z",
       "trade_count": 490,
@@ -40498,7 +40498,7 @@
     "QUARTZ": {
       "symbol": "QUARTZ",
       "latest_price": 9.5195,
-      "latest_timestamp": "2026-12-30T06:07:25Z",
+      "latest_timestamp": "2026-12-30T06:08:58Z",
       "first_trade": "2026-12-15T21:13:15Z",
       "last_trade": "2026-12-30T05:39:51Z",
       "trade_count": 143,
@@ -41158,7 +41158,7 @@
     "RBAR": {
       "symbol": "RBAR",
       "latest_price": 112.279,
-      "latest_timestamp": "2026-12-30T06:07:25Z",
+      "latest_timestamp": "2026-12-30T06:08:58Z",
       "first_trade": "2026-12-15T19:39:33Z",
       "last_trade": "2026-12-27T09:31:15Z",
       "trade_count": 13,
@@ -41269,7 +41269,7 @@
     "RHODIUM": {
       "symbol": "RHODIUM",
       "latest_price": 1.15154,
-      "latest_timestamp": "2026-12-30T06:07:25Z",
+      "latest_timestamp": "2026-12-30T06:08:58Z",
       "first_trade": "2026-12-15T19:39:09Z",
       "last_trade": "2026-12-30T05:37:51Z",
       "trade_count": 435,
@@ -43441,7 +43441,7 @@
     "SANDSTONE": {
       "symbol": "SANDSTONE",
       "latest_price": 9.02668,
-      "latest_timestamp": "2026-12-30T06:07:25Z",
+      "latest_timestamp": "2026-12-30T06:08:58Z",
       "first_trade": "2026-12-15T21:42:15Z",
       "last_trade": "2026-12-30T05:38:09Z",
       "trade_count": 137,
@@ -44092,7 +44092,7 @@
     "SEED": {
       "symbol": "SEED",
       "latest_price": 0.29484,
-      "latest_timestamp": "2026-12-30T06:07:25Z",
+      "latest_timestamp": "2026-12-30T06:08:58Z",
       "first_trade": "2026-12-15T20:49:15Z",
       "last_trade": "2026-12-30T05:34:27Z",
       "trade_count": 1459,
@@ -46912,7 +46912,7 @@
     "SOUL": {
       "symbol": "SOUL",
       "latest_price": 0.25468,
-      "latest_timestamp": "2026-12-30T06:07:25Z",
+      "latest_timestamp": "2026-12-30T06:08:58Z",
       "first_trade": "2026-12-15T19:35:51Z",
       "last_trade": "2026-12-30T05:22:51Z",
       "trade_count": 1082,
@@ -49615,7 +49615,7 @@
     "SPARKSTONE": {
       "symbol": "SPARKSTONE",
       "latest_price": 0.2314,
-      "latest_timestamp": "2026-12-30T06:07:25Z",
+      "latest_timestamp": "2026-12-30T06:08:58Z",
       "first_trade": "2026-12-15T21:40:33Z",
       "last_trade": "2026-12-30T05:34:57Z",
       "trade_count": 1119,
@@ -52309,7 +52309,7 @@
     "SPS": {
       "symbol": "SPS",
       "latest_price": 6.8847,
-      "latest_timestamp": "2026-12-30T06:07:25Z",
+      "latest_timestamp": "2026-12-30T06:08:58Z",
       "first_trade": "2026-12-01T00:06:00Z",
       "last_trade": "2026-12-30T06:04:30Z",
       "trade_count": 3048,
@@ -58405,7 +58405,7 @@
     "STEW": {
       "symbol": "STEW",
       "latest_price": 1.52391,
-      "latest_timestamp": "2026-12-30T06:07:25Z",
+      "latest_timestamp": "2026-12-30T06:08:58Z",
       "first_trade": "2026-12-15T20:17:21Z",
       "last_trade": "2026-12-30T05:30:45Z",
       "trade_count": 551,
@@ -60379,7 +60379,7 @@
     "STONE": {
       "symbol": "STONE",
       "latest_price": 0.05361,
-      "latest_timestamp": "2026-12-30T06:07:25Z",
+      "latest_timestamp": "2026-12-30T06:08:58Z",
       "first_trade": "2026-12-01T00:11:00Z",
       "last_trade": "2026-12-30T06:06:21Z",
       "trade_count": 2664,
@@ -65926,7 +65926,7 @@
     "STORM": {
       "symbol": "STORM",
       "latest_price": 0.26609,
-      "latest_timestamp": "2026-12-30T06:07:25Z",
+      "latest_timestamp": "2026-12-30T06:08:58Z",
       "first_trade": "2026-12-15T19:53:54Z",
       "last_trade": "2026-12-30T05:29:27Z",
       "trade_count": 947,
@@ -68395,7 +68395,7 @@
     "TBAR": {
       "symbol": "TBAR",
       "latest_price": 13.47919,
-      "latest_timestamp": "2026-12-30T06:07:25Z",
+      "latest_timestamp": "2026-12-30T06:08:58Z",
       "first_trade": "2026-12-15T20:39:24Z",
       "last_trade": "2026-12-30T04:16:27Z",
       "trade_count": 244,
@@ -69505,7 +69505,7 @@
     "TIN": {
       "symbol": "TIN",
       "latest_price": 0.36293,
-      "latest_timestamp": "2026-12-30T06:07:25Z",
+      "latest_timestamp": "2026-12-30T06:08:58Z",
       "first_trade": "2026-12-15T22:05:12Z",
       "last_trade": "2026-12-30T05:52:15Z",
       "trade_count": 599,
@@ -71893,7 +71893,7 @@
     "TRIFOIL": {
       "symbol": "TRIFOIL",
       "latest_price": 1.61395,
-      "latest_timestamp": "2026-12-30T06:07:25Z",
+      "latest_timestamp": "2026-12-30T06:08:58Z",
       "first_trade": "2026-12-15T19:36:30Z",
       "last_trade": "2026-12-30T05:33:51Z",
       "trade_count": 492,
@@ -73939,7 +73939,7 @@
     "VANADIUM": {
       "symbol": "VANADIUM",
       "latest_price": 3.52001,
-      "latest_timestamp": "2026-12-30T06:07:25Z",
+      "latest_timestamp": "2026-12-30T06:08:58Z",
       "first_trade": "2026-12-15T19:35:30Z",
       "last_trade": "2026-12-30T05:38:09Z",
       "trade_count": 450,
@@ -76246,7 +76246,7 @@
     "VBAR": {
       "symbol": "VBAR",
       "latest_price": 256.926,
-      "latest_timestamp": "2026-12-30T06:07:25Z",
+      "latest_timestamp": "2026-12-30T06:08:58Z",
       "first_trade": "2026-12-15T19:35:15Z",
       "last_trade": "2026-12-28T16:07:03Z",
       "trade_count": 16,
@@ -76357,7 +76357,7 @@
     "VIRTULIUM": {
       "symbol": "VIRTULIUM",
       "latest_price": 0.25544,
-      "latest_timestamp": "2026-12-30T06:07:25Z",
+      "latest_timestamp": "2026-12-30T06:08:58Z",
       "first_trade": "2026-12-15T19:36:54Z",
       "last_trade": "2026-12-30T05:41:45Z",
       "trade_count": 782,
@@ -78745,7 +78745,7 @@
     "VOUCHER": {
       "symbol": "VOUCHER",
       "latest_price": 24.19307,
-      "latest_timestamp": "2026-12-30T06:07:25Z",
+      "latest_timestamp": "2026-12-30T06:08:58Z",
       "first_trade": "2026-12-01T00:03:57Z",
       "last_trade": "2026-12-30T05:22:21Z",
       "trade_count": 1451,
@@ -84022,7 +84022,7 @@
     "WOOD": {
       "symbol": "WOOD",
       "latest_price": 0.01729,
-      "latest_timestamp": "2026-12-30T06:07:25Z",
+      "latest_timestamp": "2026-12-30T06:08:58Z",
       "first_trade": "2026-12-01T01:44:00Z",
       "last_trade": "2026-12-30T05:24:45Z",
       "trade_count": 3597,

@@ -1,8 +1,8 @@
 {
-  "last_indexed_block": 113027380,
-  "last_indexed_time": "2027-01-01T07:17:03.763750Z",
+  "last_indexed_block": 113042719,
+  "last_indexed_time": "2027-01-01T20:06:16.125333Z",
   "target_start": "2026-12-01T00:00:00Z",
-  "events_total": 34585,
-  "events_trade": 34583,
+  "events_total": 35921,
+  "events_trade": 35919,
   "events_liquidity": 1
 }
